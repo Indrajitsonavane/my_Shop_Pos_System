@@ -1,0 +1,165 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace My_Shop_Billing_System
+{
+    public partial class frm_MDI : Form
+    {
+        public frm_MDI()
+        {
+            InitializeComponent();
+        }
+
+        private void addSuppliertoolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Supplier.frm_Add_Supplier obj = new Forms.Supplier.frm_Add_Supplier();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void addCustomerToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.POS.frm_Add_Sales obj = new Forms.POS.frm_Add_Sales();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void viewCustomerToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.POS.frm_Edit_Bills obj = new Forms.POS.frm_Edit_Bills();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void addProductToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Product.frm_Add_Product obj = new Forms.Product.frm_Add_Product();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void updateProductToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Product.frm_Edit_Product obj = new Forms.Product.frm_Edit_Product();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void viewProductToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Product.frm_View_Product  obj = new Forms.Product.frm_View_Product();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void addCetegoryToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Category.frm_Add_Category obj = new Forms.Category.frm_Add_Category();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+
+
+        private void viewCAtegoryToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Category.frm_View_Category obj = new Forms.Category.frm_View_Category();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void addStockToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Stock.frm_Add_Stock obj = new Forms.Stock.frm_Add_Stock();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void viewStockToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Stock.frm_View_Stock obj = new Forms.Stock.frm_View_Stock();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void updateSupplierToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Supplier.frm_Edit_Supplier obj = new Forms.Supplier.frm_Edit_Supplier();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void viewSupplierToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Supplier.frm_Add_Supplier obj = new Forms.Supplier.frm_Add_Supplier();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void addUserToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.User.frm_View_User obj = new Forms.User.frm_View_User();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void viewUserToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.User.frm_View_User obj = new Forms.User.frm_View_User();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void addShopToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Shop.frm_Add_Shop obj = new Forms.Shop.frm_Add_Shop();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        private void viewShopToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            Forms.Shop.frm_View_Shop obj = new Forms.Shop.frm_View_Shop();
+            obj.MdiParent = this;
+            obj.Show();
+        }
+
+        // for clear MDI Container
+        public void Mdi_Clear()
+        {
+
+            if (ActiveMdiChild != null)
+            {
+                ActiveMdiChild.Close();
+            }
+        }
+
+        private void frm_MDI_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

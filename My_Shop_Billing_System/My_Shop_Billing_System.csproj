@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{02A257A3-A566-44EB-A13B-322E97EE273E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>My_Shop_Billing_System</RootNamespace>
+    <AssemblyName>My_Shop_Billing_System</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\Brcode\frm_Barcode_Genration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Brcode\frm_Barcode_Genration.Designer.cs">
+      <DependentUpon>frm_Barcode_Genration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Category\frm_Add_Category.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Category\frm_Add_Category.Designer.cs">
+      <DependentUpon>frm_Add_Category.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Category\frm_View_Category.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Category\frm_View_Category.Designer.cs">
+      <DependentUpon>frm_View_Category.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\POS\frm_Add_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\POS\frm_Add_Sales.Designer.cs">
+      <DependentUpon>frm_Add_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\POS\frm_Edit_Bills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\POS\frm_Edit_Bills.Designer.cs">
+      <DependentUpon>frm_Edit_Bills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Product\frm_Add_Product.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Product\frm_Add_Product.Designer.cs">
+      <DependentUpon>frm_Add_Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Product\frm_Edit_Product.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Product\frm_Edit_Product.Designer.cs">
+      <DependentUpon>frm_Edit_Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Product\frm_View_Product.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Product\frm_View_Product.Designer.cs">
+      <DependentUpon>frm_View_Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Shop\frm_Add_Shop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Shop\frm_Add_Shop.Designer.cs">
+      <DependentUpon>frm_Add_Shop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Shop\frm_View_Shop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Shop\frm_View_Shop.Designer.cs">
+      <DependentUpon>frm_View_Shop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Stock\frm_Add_Stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Stock\frm_Add_Stock.Designer.cs">
+      <DependentUpon>frm_Add_Stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Stock\frm_View_Stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Stock\frm_View_Stock.Designer.cs">
+      <DependentUpon>frm_View_Stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Supplier\frm_Add_Supplier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Supplier\frm_Add_Supplier.Designer.cs">
+      <DependentUpon>frm_Add_Supplier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Supplier\frm_Edit_Supplier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Supplier\frm_Edit_Supplier.Designer.cs">
+      <DependentUpon>frm_Edit_Supplier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Supplier\frm_View_Supplier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Supplier\frm_View_Supplier.Designer.cs">
+      <DependentUpon>frm_View_Supplier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User\frm_Add_New_User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\User\frm_Add_New_User.Designer.cs">
+      <DependentUpon>frm_Add_New_User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User\frm_Edit_User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\User\frm_Edit_User.Designer.cs">
+      <DependentUpon>frm_Edit_User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User\frm_View_User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\User\frm_View_User.Designer.cs">
+      <DependentUpon>frm_View_User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Login.Designer.cs">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_MDI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_MDI.Designer.cs">
+      <DependentUpon>frm_MDI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\cls_helper.cs" />
+    <Compile Include="Model\cls_connection.cs" />
+    <Compile Include="Model\cls_execute_function.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Forms\Brcode\frm_Barcode_Genration.resx">
+      <DependentUpon>frm_Barcode_Genration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Category\frm_Add_Category.resx">
+      <DependentUpon>frm_Add_Category.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Category\frm_View_Category.resx">
+      <DependentUpon>frm_View_Category.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\POS\frm_Add_Sales.resx">
+      <DependentUpon>frm_Add_Sales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\POS\frm_Edit_Bills.resx">
+      <DependentUpon>frm_Edit_Bills.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Product\frm_Add_Product.resx">
+      <DependentUpon>frm_Add_Product.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Product\frm_Edit_Product.resx">
+      <DependentUpon>frm_Edit_Product.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Product\frm_View_Product.resx">
+      <DependentUpon>frm_View_Product.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Shop\frm_Add_Shop.resx">
+      <DependentUpon>frm_Add_Shop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Shop\frm_View_Shop.resx">
+      <DependentUpon>frm_View_Shop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Stock\frm_Add_Stock.resx">
+      <DependentUpon>frm_Add_Stock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Stock\frm_View_Stock.resx">
+      <DependentUpon>frm_View_Stock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Supplier\frm_Add_Supplier.resx">
+      <DependentUpon>frm_Add_Supplier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Supplier\frm_Edit_Supplier.resx">
+      <DependentUpon>frm_Edit_Supplier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Supplier\frm_View_Supplier.resx">
+      <DependentUpon>frm_View_Supplier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User\frm_Add_New_User.resx">
+      <DependentUpon>frm_Add_New_User.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User\frm_Edit_User.resx">
+      <DependentUpon>frm_Edit_User.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User\frm_View_User.resx">
+      <DependentUpon>frm_View_User.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Login.resx">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_MDI.resx">
+      <DependentUpon>frm_MDI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="controller\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
