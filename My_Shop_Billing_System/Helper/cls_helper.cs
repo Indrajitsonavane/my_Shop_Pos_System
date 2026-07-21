@@ -2,23 +2,26 @@
 using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+
+
 namespace My_Shop_Billing_System.Helper
 {
-    internal class cls_helper
+    internal class  cls_helper
     {
-        private static void KeyPress_Only_Numric(object sender, KeyPressEventArgs e) // KEYPRESS 
+        public static void KeyPress_Only_Numric(object sender, KeyPressEventArgs e) // KEYPRESS 
         {
             if (!(char.IsDigit(e.KeyChar) || e.KeyChar == (char)Keys.Back))
             {
                 e.Handled = true;
             }
         }
-        private static void KeyPress_Only_Text(object sender, KeyPressEventArgs e)   // KEYPRESS 
+        public static void KeyPress_Only_Text(object sender, KeyPressEventArgs e)   // KEYPRESS 
         {
             if (!(Char.IsLetter(e.KeyChar) || (e.KeyChar == (char)Keys.Back) || (e.KeyChar == (char)Keys.Space) || (e.KeyChar == (char)Keys.ShiftKey) || (e.KeyChar == (char)Keys.CapsLock)))
             {
@@ -27,7 +30,7 @@ namespace My_Shop_Billing_System.Helper
         }
 
 
-        private static int Auto_Incr(string Table_Name, string ColName, int Spt) // AUTOINCRIMENT
+        public static int Auto_Incr(string Table_Name, string ColName, int Spt) // AUTOINCRIMENT
         {
             Model.cls_connection.Con_Open();
 
@@ -60,5 +63,53 @@ namespace My_Shop_Billing_System.Helper
 
             return Cnt;
         }
+
+
+        public static int Find_id(string quary)
+        {
+            int id = 0;
+
+            Model.cls_connection.Con.Open();
+
+            SqlCommand Cmd = new SqlCommand();
+
+            Cmd.Connection= Model.cls_connection.Con;
+
+            Cmd.CommandText = quary ;
+
+           id = Convert.ToInt32(Cmd.ExecuteScalar());
+
+
+            Model.cls_connection.Con_Close();
+            return id;
+        }
+
+
+       public static void ResetControls(Control parent)
+        {
+            foreach (Control c in parent.Controls)
+            {
+                if (c is TextBox txt)
+                    txt.Clear();
+
+                else if (c is ComboBox cmb)
+                    cmb.SelectedIndex = -1;
+
+                else if (c is CheckBox chk)
+                    chk.Checked = false;
+
+                else if (c is RadioButton rb)
+                    rb.Checked = false;
+
+                else if (c is DateTimePicker dtp)
+                    dtp.Value = DateTime.Now;
+
+                if (c.HasChildren)
+                    ResetControls(c);
+            }
+        }
+
+
+
     }
 }

@@ -29,21 +29,34 @@ namespace My_Shop_Billing_System.Forms.Product
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.btn_Submit = new System.Windows.Forms.Button();
             this.btn_Refresh = new System.Windows.Forms.Button();
             this.tab_Pag = new System.Windows.Forms.TabPage();
             this.gb_Add_Add_Marchant_Details = new System.Windows.Forms.GroupBox();
             this.gb_Gread = new System.Windows.Forms.GroupBox();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.dgv_add_product = new System.Windows.Forms.DataGridView();
+            this.id = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.product_name = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.category = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.purchase_price = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.sale_price = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.opening_stock = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.unit = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.mrp = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.bercode = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.delete = new System.Windows.Forms.DataGridViewButtonColumn();
             this.gb_Add_Produt = new System.Windows.Forms.GroupBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btn_Add = new System.Windows.Forms.Button();
             this.btn_Genrate_Barcode = new System.Windows.Forms.Button();
+            this.cmb_supplier_Name = new System.Windows.Forms.ComboBox();
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.lbl_Supplier_Name = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
             this.lbl_MRP = new System.Windows.Forms.Label();
             this.tb_MRP = new System.Windows.Forms.TextBox();
             this.lbl_Barcode = new System.Windows.Forms.Label();
@@ -67,11 +80,10 @@ namespace My_Shop_Billing_System.Forms.Product
             this.dtp_Product_Date = new System.Windows.Forms.DateTimePicker();
             this.lbl_Date = new System.Windows.Forms.Label();
             this.tabControl1 = new System.Windows.Forms.TabControl();
-            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.tab_Pag.SuspendLayout();
             this.gb_Add_Add_Marchant_Details.SuspendLayout();
             this.gb_Gread.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_add_product)).BeginInit();
             this.gb_Add_Produt.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.tb_Bink_Details.SuspendLayout();
@@ -90,6 +102,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.btn_Submit.TabIndex = 7;
             this.btn_Submit.Text = "Submit";
             this.btn_Submit.UseVisualStyleBackColor = false;
+            this.btn_Submit.Click += new System.EventHandler(this.btn_Submit_Click);
             // 
             // btn_Refresh
             // 
@@ -135,7 +148,7 @@ namespace My_Shop_Billing_System.Forms.Product
             // 
             // gb_Gread
             // 
-            this.gb_Gread.Controls.Add(this.dataGridView1);
+            this.gb_Gread.Controls.Add(this.dgv_add_product);
             this.gb_Gread.Dock = System.Windows.Forms.DockStyle.Top;
             this.gb_Gread.Location = new System.Drawing.Point(4, 221);
             this.gb_Gread.Name = "gb_Gread";
@@ -143,25 +156,120 @@ namespace My_Shop_Billing_System.Forms.Product
             this.gb_Gread.TabIndex = 25;
             this.gb_Gread.TabStop = false;
             // 
-            // dataGridView1
+            // dgv_add_product
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridView1.Location = new System.Drawing.Point(3, 20);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(1552, 284);
-            this.dataGridView1.TabIndex = 0;
+            this.dgv_add_product.AllowUserToAddRows = false;
+            this.dgv_add_product.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Tai Le", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dgv_add_product.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgv_add_product.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgv_add_product.BackgroundColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgv_add_product.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            this.dgv_add_product.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgv_add_product.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.id,
+            this.product_name,
+            this.category,
+            this.purchase_price,
+            this.sale_price,
+            this.opening_stock,
+            this.unit,
+            this.mrp,
+            this.bercode,
+            this.delete});
+            this.dgv_add_product.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgv_add_product.Location = new System.Drawing.Point(3, 20);
+            this.dgv_add_product.Name = "dgv_add_product";
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgv_add_product.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            this.dgv_add_product.RowHeadersWidth = 51;
+            this.dgv_add_product.RowTemplate.Height = 24;
+            this.dgv_add_product.Size = new System.Drawing.Size(1552, 284);
+            this.dgv_add_product.TabIndex = 0;
+            this.dgv_add_product.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_add_product_CellContentClick);
+            // 
+            // id
+            // 
+            this.id.HeaderText = "ID";
+            this.id.MinimumWidth = 6;
+            this.id.Name = "id";
+            // 
+            // product_name
+            // 
+            this.product_name.HeaderText = "Product Name";
+            this.product_name.MinimumWidth = 6;
+            this.product_name.Name = "product_name";
+            // 
+            // category
+            // 
+            this.category.HeaderText = "Category";
+            this.category.MinimumWidth = 6;
+            this.category.Name = "category";
+            // 
+            // purchase_price
+            // 
+            this.purchase_price.HeaderText = "Purchase Price";
+            this.purchase_price.MinimumWidth = 6;
+            this.purchase_price.Name = "purchase_price";
+            // 
+            // sale_price
+            // 
+            this.sale_price.HeaderText = "Sale Price";
+            this.sale_price.MinimumWidth = 6;
+            this.sale_price.Name = "sale_price";
+            // 
+            // opening_stock
+            // 
+            this.opening_stock.HeaderText = "Opening Stock";
+            this.opening_stock.MinimumWidth = 6;
+            this.opening_stock.Name = "opening_stock";
+            // 
+            // unit
+            // 
+            this.unit.HeaderText = "Unit";
+            this.unit.MinimumWidth = 6;
+            this.unit.Name = "unit";
+            // 
+            // mrp
+            // 
+            this.mrp.HeaderText = "M.R.P";
+            this.mrp.MinimumWidth = 6;
+            this.mrp.Name = "mrp";
+            // 
+            // bercode
+            // 
+            this.bercode.HeaderText = "Barcode";
+            this.bercode.MinimumWidth = 6;
+            this.bercode.Name = "bercode";
+            // 
+            // delete
+            // 
+            this.delete.HeaderText = "DELETE";
+            this.delete.MinimumWidth = 6;
+            this.delete.Name = "delete";
             // 
             // gb_Add_Produt
             // 
             this.gb_Add_Produt.Controls.Add(this.groupBox1);
+            this.gb_Add_Produt.Controls.Add(this.cmb_supplier_Name);
             this.gb_Add_Produt.Controls.Add(this.label3);
             this.gb_Add_Produt.Controls.Add(this.label2);
             this.gb_Add_Produt.Controls.Add(this.label1);
             this.gb_Add_Produt.Controls.Add(this.lbl_Supplier_Name);
-            this.gb_Add_Produt.Controls.Add(this.textBox1);
             this.gb_Add_Produt.Controls.Add(this.lbl_MRP);
             this.gb_Add_Produt.Controls.Add(this.tb_MRP);
             this.gb_Add_Produt.Controls.Add(this.lbl_Barcode);
@@ -197,7 +305,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.groupBox1.Location = new System.Drawing.Point(1355, 20);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(200, 177);
-            this.groupBox1.TabIndex = 45;
+            this.groupBox1.TabIndex = 48;
             this.groupBox1.TabStop = false;
             // 
             // btn_Add
@@ -211,6 +319,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.btn_Add.TabIndex = 32;
             this.btn_Add.Text = "ADD";
             this.btn_Add.UseVisualStyleBackColor = false;
+            this.btn_Add.Click += new System.EventHandler(this.btn_Add_Click);
             // 
             // btn_Genrate_Barcode
             // 
@@ -223,6 +332,19 @@ namespace My_Shop_Billing_System.Forms.Product
             this.btn_Genrate_Barcode.TabIndex = 33;
             this.btn_Genrate_Barcode.Text = "Genrate Barcode";
             this.btn_Genrate_Barcode.UseVisualStyleBackColor = false;
+            // 
+            // cmb_supplier_Name
+            // 
+            this.cmb_supplier_Name.AutoCompleteCustomSource.AddRange(new string[] {
+            "temp"});
+            this.cmb_supplier_Name.BackColor = System.Drawing.SystemColors.Info;
+            this.cmb_supplier_Name.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmb_supplier_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmb_supplier_Name.FormattingEnabled = true;
+            this.cmb_supplier_Name.Location = new System.Drawing.Point(1178, 26);
+            this.cmb_supplier_Name.Name = "cmb_supplier_Name";
+            this.cmb_supplier_Name.Size = new System.Drawing.Size(259, 37);
+            this.cmb_supplier_Name.TabIndex = 46;
             // 
             // label3
             // 
@@ -268,17 +390,6 @@ namespace My_Shop_Billing_System.Forms.Product
             this.lbl_Supplier_Name.TabIndex = 41;
             this.lbl_Supplier_Name.Text = "Supplier Name :";
             // 
-            // textBox1
-            // 
-            this.textBox1.BackColor = System.Drawing.SystemColors.Info;
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(1169, 25);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4);
-            this.textBox1.MaxLength = 80;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(317, 36);
-            this.textBox1.TabIndex = 40;
-            // 
             // lbl_MRP
             // 
             this.lbl_MRP.AutoSize = true;
@@ -300,6 +411,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_MRP.Name = "tb_MRP";
             this.tb_MRP.Size = new System.Drawing.Size(224, 36);
             this.tb_MRP.TabIndex = 39;
+            this.tb_MRP.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_MRP_KeyPress);
             // 
             // lbl_Barcode
             // 
@@ -344,13 +456,20 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_Opening_Stock.Name = "tb_Opening_Stock";
             this.tb_Opening_Stock.Size = new System.Drawing.Size(174, 36);
             this.tb_Opening_Stock.TabIndex = 32;
+            this.tb_Opening_Stock.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Sales_Prise_KeyPress);
             // 
             // cmb_Unit
             // 
+            this.cmb_Unit.AutoCompleteCustomSource.AddRange(new string[] {
+            "kg",
+            "cm"});
             this.cmb_Unit.BackColor = System.Drawing.SystemColors.Info;
             this.cmb_Unit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmb_Unit.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmb_Unit.FormattingEnabled = true;
+            this.cmb_Unit.Items.AddRange(new object[] {
+            "kg",
+            "ml"});
             this.cmb_Unit.Location = new System.Drawing.Point(833, 23);
             this.cmb_Unit.Name = "cmb_Unit";
             this.cmb_Unit.Size = new System.Drawing.Size(96, 37);
@@ -399,6 +518,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_Purchase_Price.Name = "tb_Purchase_Price";
             this.tb_Purchase_Price.Size = new System.Drawing.Size(168, 36);
             this.tb_Purchase_Price.TabIndex = 15;
+            this.tb_Purchase_Price.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Purchase_Price_KeyPress);
             // 
             // tb_Sales_Prise
             // 
@@ -410,6 +530,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_Sales_Prise.Name = "tb_Sales_Prise";
             this.tb_Sales_Prise.Size = new System.Drawing.Size(188, 36);
             this.tb_Sales_Prise.TabIndex = 18;
+            this.tb_Sales_Prise.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Sales_Prise_KeyPress);
             // 
             // lbl_Product_Name
             // 
@@ -432,9 +553,12 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_Product_Name.Name = "tb_Product_Name";
             this.tb_Product_Name.Size = new System.Drawing.Size(230, 36);
             this.tb_Product_Name.TabIndex = 13;
+            this.tb_Product_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Product_Name_KeyPress);
             // 
             // cmb_Category
             // 
+            this.cmb_Category.AutoCompleteCustomSource.AddRange(new string[] {
+            "temp"});
             this.cmb_Category.BackColor = System.Drawing.SystemColors.Info;
             this.cmb_Category.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmb_Category.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -448,7 +572,7 @@ namespace My_Shop_Billing_System.Forms.Product
             // 
             this.lbl_Product_ID.AutoSize = true;
             this.lbl_Product_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Product_ID.Location = new System.Drawing.Point(29, 32);
+            this.lbl_Product_ID.Location = new System.Drawing.Point(17, 32);
             this.lbl_Product_ID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbl_Product_ID.Name = "lbl_Product_ID";
             this.lbl_Product_ID.Size = new System.Drawing.Size(145, 29);
@@ -553,7 +677,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tab_Pag.ResumeLayout(false);
             this.gb_Add_Add_Marchant_Details.ResumeLayout(false);
             this.gb_Gread.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_add_product)).EndInit();
             this.gb_Add_Produt.ResumeLayout(false);
             this.gb_Add_Produt.PerformLayout();
             this.groupBox1.ResumeLayout(false);
@@ -589,21 +713,30 @@ namespace My_Shop_Billing_System.Forms.Product
         private System.Windows.Forms.Label lbl_Opening_Stock;
         private System.Windows.Forms.TextBox tb_Opening_Stock;
         private System.Windows.Forms.GroupBox gb_Gread;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgv_add_product;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.Button btn_Add;
-        private System.Windows.Forms.Button btn_Genrate_Barcode;
-        private System.ComponentModel.BackgroundWorker backgroundWorker1;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label lbl_Supplier_Name;
-        private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Label lbl_MRP;
         private System.Windows.Forms.TextBox tb_MRP;
         private System.Windows.Forms.Label lbl_Barcode;
         private System.Windows.Forms.TextBox tb_Barcode;
         private System.Windows.Forms.ComboBox cmb_Unit;
         private System.Windows.Forms.Label lbl_Unit;
+        private System.Windows.Forms.ComboBox cmb_supplier_Name;
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.Button btn_Add;
+        private System.Windows.Forms.Button btn_Genrate_Barcode;
+        private System.Windows.Forms.DataGridViewTextBoxColumn id;
+        private System.Windows.Forms.DataGridViewTextBoxColumn product_name;
+        private System.Windows.Forms.DataGridViewTextBoxColumn category;
+        private System.Windows.Forms.DataGridViewTextBoxColumn purchase_price;
+        private System.Windows.Forms.DataGridViewTextBoxColumn sale_price;
+        private System.Windows.Forms.DataGridViewTextBoxColumn opening_stock;
+        private System.Windows.Forms.DataGridViewTextBoxColumn unit;
+        private System.Windows.Forms.DataGridViewTextBoxColumn mrp;
+        private System.Windows.Forms.DataGridViewTextBoxColumn bercode;
+        private System.Windows.Forms.DataGridViewButtonColumn delete;
     }
 }

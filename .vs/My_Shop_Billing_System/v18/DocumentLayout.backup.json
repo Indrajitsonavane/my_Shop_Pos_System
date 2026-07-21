@@ -3,11 +3,20 @@
   "WorkspaceRootPath": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT My Shop\\My_Shop_Billing_System\\My_Shop_Billing_System\\Model\\cls_execute_func.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\product\\frm_add_product.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\product\\frm_add_product.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\model\\cls_execute_function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\model\\cls_execute_function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\helper\\cls_helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\helper\\cls_helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,27 +31,52 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "cls_execute_func.cs",
-              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_System\\My_Shop_Billing_System\\Model\\cls_execute_func.cs",
-              "RelativeDocumentMoniker": "..\\..\\My_Shop_Billing_System\\My_Shop_Billing_System\\Model\\cls_execute_func.cs",
-              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_System\\My_Shop_Billing_System\\Model\\cls_execute_func.cs",
-              "RelativeToolTip": "..\\..\\My_Shop_Billing_System\\My_Shop_Billing_System\\Model\\cls_execute_func.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Title": "frm_Add_Product.Designer.cs",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
+              "ViewState": "AgIAAJoCAAAAAAAAAAAkwKMCAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T05:45:26.198Z",
+              "WhenOpened": "2026-07-21T19:53:42.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_Add_Product.cs [Design]",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs [Design]",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T19:32:57.005Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cls_helper.cs",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Helper\\cls_helper.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Helper\\cls_helper.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Helper\\cls_helper.cs",
+              "RelativeToolTip": "My_Shop_Billing_System\\Helper\\cls_helper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADgvxUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T19:18:06.225Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "cls_execute_function.cs",
-              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Model\\cls_execute_function.cs",
-              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Model\\cls_execute_function.cs",
-              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Model\\cls_execute_function.cs",
-              "RelativeToolTip": "My_Shop_Billing_System\\Model\\cls_execute_function.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Title": "frm_Add_Product.cs",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvz8AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T05:44:50.661Z",
+              "WhenOpened": "2026-07-21T12:01:41.492Z",
               "EditorCaption": ""
             }
           ]
