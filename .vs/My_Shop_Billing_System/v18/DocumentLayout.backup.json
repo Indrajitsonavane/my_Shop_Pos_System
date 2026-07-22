@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\product\\frm_add_product.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\product\\frm_add_product.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\shop\\frm_add_shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\shop\\frm_add_shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\shop\\frm_add_shop.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\shop\\frm_add_shop.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\product\\frm_add_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\supplier\\frm_add_supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\supplier\\frm_add_supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\helper\\cls_helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\helper\\cls_helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\supplier\\frm_add_supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\supplier\\frm_add_supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|d:\\project my shop\\my_shop_billing_systemnew_backup\\my_shop_billing_system\\my_shop_billing_system\\forms\\shop\\frm_add_shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02A257A3-A566-44EB-A13B-322E97EE273E}|My_Shop_Billing_System\\My_Shop_Billing_System.csproj|solutionrelative:my_shop_billing_system\\forms\\shop\\frm_add_shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,58 +30,70 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "frm_Add_Product.Designer.cs",
-              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
-              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
-              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
-              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.Designer.cs",
-              "ViewState": "AgIAAJoCAAAAAAAAAAAkwKMCAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T19:53:42.205Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "frm_Add_Product.cs [Design]",
-              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
-              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
-              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs [Design]",
-              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs [Design]",
+              "Title": "frm_Add_Supplier.cs",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs*",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs*",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAewGgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T19:32:57.005Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-07-22T21:39:48.412Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "cls_helper.cs",
-              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Helper\\cls_helper.cs",
-              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Helper\\cls_helper.cs",
-              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Helper\\cls_helper.cs",
-              "RelativeToolTip": "My_Shop_Billing_System\\Helper\\cls_helper.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAADgvxUAAAAMAAAAAAAAAA==",
+              "Title": "frm_Add_Supplier.cs [Design]",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs [Design]*",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Supplier\\frm_Add_Supplier.cs [Design]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T19:18:06.225Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-22T21:39:46.903Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "frm_Add_Product.cs",
-              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
-              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
-              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
-              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Product\\frm_Add_Product.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAADwvz8AAAAWAAAAAAAAAA==",
+              "Title": "frm_Add_Shop.Designer.cs",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.Designer.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.Designer.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.Designer.cs",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.Designer.cs",
+              "ViewState": "AgIAAIgBAAAAAAAAAAAkwJEBAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T12:01:41.492Z",
+              "WhenOpened": "2026-07-22T21:39:04.357Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_Add_Shop.cs",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIAxwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T21:29:13.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_Add_Shop.cs [Design]",
+              "DocumentMoniker": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs",
+              "RelativeDocumentMoniker": "My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs",
+              "ToolTip": "D:\\PROJECT My Shop\\My_Shop_Billing_SystemNEW_BACKUP\\My_Shop_Billing_System\\My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs [Design]",
+              "RelativeToolTip": "My_Shop_Billing_System\\Forms\\Shop\\frm_Add_Shop.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T21:29:11.751Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }

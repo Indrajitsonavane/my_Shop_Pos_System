@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Data;
 using System.Windows.Forms;
+using static My_Shop_Billing_System.Helper.cls_helper;
 
 namespace My_Shop_Billing_System.Forms.Product
 {
@@ -11,26 +12,27 @@ namespace My_Shop_Billing_System.Forms.Product
             InitializeComponent();
             //this.KeyPreview = true;
             //this.KeyDown += frm_Add_Product_KeyDown;
+
         }
 
         private void frm_Add_Product_Load(object sender, EventArgs e)
         {
+
+            JsonHelper.Loaditems(cmb_Unit , "json/units.json");
+
             tb_Product_ID.Text = Convert.ToString(Helper.cls_helper.Auto_Incr("Product_Details", "Product_ID", 1));
+
             DataTable dt = Model.cls_execute_function.ExcuteDatatble("select Category_Id, Category_Name from Category_Details where Status = 1");
 
             cmb_Category.DataSource = dt;
             cmb_Category.DisplayMember = "Category_Name";
             cmb_Category.ValueMember = "Category_Id";
 
-
-
             DataTable dt1 = Model.cls_execute_function.ExcuteDatatble("select Supplier_ID, Supplier_Name from Supplier_Details where Status = 1");
 
             cmb_supplier_Name.DataSource = dt1;
             cmb_supplier_Name.DisplayMember = "Supplier_Name";
             cmb_supplier_Name.ValueMember = "Supplier_ID";
-
-
 
         }
 
@@ -61,6 +63,7 @@ namespace My_Shop_Billing_System.Forms.Product
                     {
                         MessageBox.Show("plase chack ", "The item alredy added", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
                         Helper.cls_helper.ResetControls(this);
+                        this.OnLoad(EventArgs.Empty);
                         dgv_add_product.Rows.RemoveAt(i);
                     }
                 }
@@ -72,6 +75,9 @@ namespace My_Shop_Billing_System.Forms.Product
             {
                 MessageBox.Show("chack!!!", "Fill All filds", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
             }
+
+            Helper.cls_helper.ResetControls(this);
+            this.OnLoad(EventArgs.Empty);
 
         }
 

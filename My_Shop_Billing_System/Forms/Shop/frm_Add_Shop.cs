@@ -16,5 +16,16 @@ namespace My_Shop_Billing_System.Forms.Shop
         {
             InitializeComponent();
         }
+
+        private void tb_Shop_Name_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            Helper.cls_helper.KeyPress_Only_Text(sender, e);
+
+        }
+
+        private void frm_Add_Shop_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            Helper.cls_helper.KeyPress_Only_Numric(sender, e);
+        }
     }
 }

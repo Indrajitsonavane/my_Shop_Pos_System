@@ -1,0 +1,244 @@
+[
+  {
+    "Id": 1,
+    "Name": "Piece",
+    "Code": "PCS"
+  },
+  {
+    "Id": 2,
+    "Name": "Unit",
+    "Code": "UNIT"
+  },
+  {
+    "Id": 3,
+    "Name": "Each",
+    "Code": "EA"
+  },
+  {
+    "Id": 4,
+    "Name": "Number",
+    "Code": "NOS"
+  },
+
+  {
+    "Id": 5,
+    "Name": "Kilogram",
+    "Code": "KG"
+  },
+  {
+    "Id": 6,
+    "Name": "Gram",
+    "Code": "GM"
+  },
+  {
+    "Id": 7,
+    "Name": "Milligram",
+    "Code": "MG"
+  },
+  {
+    "Id": 8,
+    "Name": "Ton",
+    "Code": "TON"
+  },
+
+  {
+    "Id": 9,
+    "Name": "Liter",
+    "Code": "LTR"
+  },
+  {
+    "Id": 10,
+    "Name": "Milliliter",
+    "Code": "ML"
+  },
+
+  {
+    "Id": 11,
+    "Name": "Meter",
+    "Code": "MTR"
+  },
+  {
+    "Id": 12,
+    "Name": "Centimeter",
+    "Code": "CM"
+  },
+  {
+    "Id": 13,
+    "Name": "Millimeter",
+    "Code": "MM"
+  },
+  {
+    "Id": 14,
+    "Name": "Foot",
+    "Code": "FT"
+  },
+  {
+    "Id": 15,
+    "Name": "Inch",
+    "Code": "IN"
+  },
+  {
+    "Id": 16,
+    "Name": "Yard",
+    "Code": "YD"
+  },
+
+  {
+    "Id": 17,
+    "Name": "Square Foot",
+    "Code": "SQFT"
+  },
+  {
+    "Id": 18,
+    "Name": "Square Meter",
+    "Code": "SQM"
+  },
+  {
+    "Id": 19,
+    "Name": "Cubic Meter",
+    "Code": "CBM"
+  },
+
+  {
+    "Id": 20,
+    "Name": "Box",
+    "Code": "BOX"
+  },
+  {
+    "Id": 21,
+    "Name": "Packet",
+    "Code": "PKT"
+  },
+  {
+    "Id": 22,
+    "Name": "Pack",
+    "Code": "PACK"
+  },
+  {
+    "Id": 23,
+    "Name": "Carton",
+    "Code": "CTN"
+  },
+  {
+    "Id": 24,
+    "Name": "Case",
+    "Code": "CASE"
+  },
+  {
+    "Id": 25,
+    "Name": "Bundle",
+    "Code": "BDL"
+  },
+  {
+    "Id": 26,
+    "Name": "Bag",
+    "Code": "BAG"
+  },
+  {
+    "Id": 27,
+    "Name": "Bottle",
+    "Code": "BTL"
+  },
+  {
+    "Id": 28,
+    "Name": "Can",
+    "Code": "CAN"
+  },
+  {
+    "Id": 29,
+    "Name": "Jar",
+    "Code": "JAR"
+  },
+  {
+    "Id": 30,
+    "Name": "Tube",
+    "Code": "TUBE"
+  },
+  {
+    "Id": 31,
+    "Name": "Tin",
+    "Code": "TIN"
+  },
+  {
+    "Id": 32,
+    "Name": "Pouch",
+    "Code": "POUCH"
+  },
+  {
+    "Id": 33,
+    "Name": "Roll",
+    "Code": "ROLL"
+  },
+  {
+    "Id": 34,
+    "Name": "Sheet",
+    "Code": "SHEET"
+  },
+  {
+    "Id": 35,
+    "Name": "Strip",
+    "Code": "STRIP"
+  },
+  {
+    "Id": 36,
+    "Name": "Tray",
+    "Code": "TRAY"
+  },
+  {
+    "Id": 37,
+    "Name": "Bucket",
+    "Code": "BUCKET"
+  },
+  {
+    "Id": 38,
+    "Name": "Drum",
+    "Code": "DRUM"
+  },
+  {
+    "Id": 39,
+    "Name": "Container",
+    "Code": "CONT"
+  },
+
+  {
+    "Id": 40,
+    "Name": "Dozen",
+    "Code": "DOZ"
+  },
+  {
+    "Id": 41,
+    "Name": "Half Dozen",
+    "Code": "HDOZ"
+  },
+  {
+    "Id": 42,
+    "Name": "Pair",
+    "Code": "PAIR"
+  },
+  {
+    "Id": 43,
+    "Name": "Set",
+    "Code": "SET"
+  },
+
+  {
+    "Id": 44,
+    "Name": "Tablet",
+    "Code": "TAB"
+  },
+  {
+    "Id": 45,
+    "Name": "Capsule",
+    "Code": "CAP"
+  },
+  {
+    "Id": 46,
+    "Name": "Vial",
+    "Code": "VIAL"
+  },
+  {
+    "Id": 47,
+    "Name": "Ampoule",
+    "Code": "AMP"
+  }
+]

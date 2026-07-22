@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1,
+    "Name": "State Bank of India"
+  },
+  {
+    "Id": 2,
+    "Name": "Bank of Baroda"
+  },
+  {
+    "Id": 3,
+    "Name": "Bank of India"
+  },
+  {
+    "Id": 4,
+    "Name": "Bank of Maharashtra"
+  },
+  {
+    "Id": 5,
+    "Name": "Canara Bank"
+  },
+  {
+    "Id": 6,
+    "Name": "Central Bank of India"
+  },
+  {
+    "Id": 7,
+    "Name": "Indian Bank"
+  },
+  {
+    "Id": 8,
+    "Name": "Indian Overseas Bank"
+  },
+  {
+    "Id": 9,
+    "Name": "Punjab National Bank"
+  },
+  {
+    "Id": 10,
+    "Name": "Punjab & Sind Bank"
+  },
+  {
+    "Id": 11,
+    "Name": "Union Bank of India"
+  },
+  {
+    "Id": 12,
+    "Name": "UCO Bank"
+  }
+]

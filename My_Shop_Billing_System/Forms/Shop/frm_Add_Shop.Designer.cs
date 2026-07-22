@@ -67,6 +67,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.btn_Refresh = new System.Windows.Forms.Button();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tab_Pag = new System.Windows.Forms.TabPage();
+            this.btn_brows = new System.Windows.Forms.Button();
             this.tb_Bink_Details.SuspendLayout();
             this.gb_Export.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.Pb_Shop_Logo)).BeginInit();
@@ -126,6 +127,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             // 
             // gb_Export
             // 
+            this.gb_Export.Controls.Add(this.btn_brows);
             this.gb_Export.Controls.Add(this.Pb_Shop_Logo);
             this.gb_Export.Dock = System.Windows.Forms.DockStyle.Right;
             this.gb_Export.Location = new System.Drawing.Point(1217, 21);
@@ -199,6 +201,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(297, 34);
             this.textBox1.TabIndex = 40;
+            this.textBox1.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             // 
             // lbl_GSTIN
             // 
@@ -273,6 +276,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Branch.Name = "tb_Branch";
             this.tb_Branch.Size = new System.Drawing.Size(261, 30);
             this.tb_Branch.TabIndex = 24;
+            this.tb_Branch.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
             // 
             // cmb_Bink_Name
             // 
@@ -317,6 +321,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Account_No.Name = "tb_Account_No";
             this.tb_Account_No.Size = new System.Drawing.Size(261, 30);
             this.tb_Account_No.TabIndex = 5;
+            this.tb_Account_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             // 
             // lbl_Account_Name
             // 
@@ -339,6 +344,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Account_Name.Name = "tb_Account_Name";
             this.tb_Account_Name.Size = new System.Drawing.Size(261, 30);
             this.tb_Account_Name.TabIndex = 3;
+            this.tb_Account_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
             // 
             // tb_GSTIN
             // 
@@ -350,6 +356,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_GSTIN.Name = "tb_GSTIN";
             this.tb_GSTIN.Size = new System.Drawing.Size(297, 34);
             this.tb_GSTIN.TabIndex = 31;
+            this.tb_GSTIN.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             // 
             // lbl_Shop_ID
             // 
@@ -450,6 +457,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Shop_Name.Name = "tb_Shop_Name";
             this.tb_Shop_Name.Size = new System.Drawing.Size(297, 36);
             this.tb_Shop_Name.TabIndex = 31;
+            this.tb_Shop_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
             // 
             // tb_Owner_Mobile_No
             // 
@@ -461,6 +469,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Owner_Mobile_No.Name = "tb_Owner_Mobile_No";
             this.tb_Owner_Mobile_No.Size = new System.Drawing.Size(297, 36);
             this.tb_Owner_Mobile_No.TabIndex = 34;
+            this.tb_Owner_Mobile_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             // 
             // tb_Shop_Phone_No
             // 
@@ -472,6 +481,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Shop_Phone_No.Name = "tb_Shop_Phone_No";
             this.tb_Shop_Phone_No.Size = new System.Drawing.Size(297, 36);
             this.tb_Shop_Phone_No.TabIndex = 33;
+            this.tb_Shop_Phone_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             // 
             // tb_Owner_Name
             // 
@@ -483,6 +493,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Owner_Name.Name = "tb_Owner_Name";
             this.tb_Owner_Name.Size = new System.Drawing.Size(297, 36);
             this.tb_Owner_Name.TabIndex = 32;
+            this.tb_Owner_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
             // 
             // btn_Submit
             // 
@@ -532,6 +543,19 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tab_Pag.Text = "Add Shop";
             this.tab_Pag.UseVisualStyleBackColor = true;
             // 
+            // btn_brows
+            // 
+            this.btn_brows.BackColor = System.Drawing.SystemColors.MenuHighlight;
+            this.btn_brows.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btn_brows.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_brows.ForeColor = System.Drawing.Color.White;
+            this.btn_brows.Location = new System.Drawing.Point(65, 311);
+            this.btn_brows.Name = "btn_brows";
+            this.btn_brows.Size = new System.Drawing.Size(242, 46);
+            this.btn_brows.TabIndex = 20;
+            this.btn_brows.Text = "Brows";
+            this.btn_brows.UseVisualStyleBackColor = false;
+            // 
             // frm_Add_Shop
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -545,6 +569,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add Shop";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             this.tb_Bink_Details.ResumeLayout(false);
             this.tb_Bink_Details.PerformLayout();
             this.gb_Export.ResumeLayout(false);
@@ -599,5 +624,6 @@ namespace My_Shop_Billing_System.Forms.Shop
         private System.Windows.Forms.PictureBox Pb_Shop_Logo;
         private System.Windows.Forms.Label lblb_FSSAI_No;
         private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.Button btn_brows;
     }
 }

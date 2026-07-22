@@ -472,7 +472,7 @@ namespace My_Shop_Billing_System.Forms.Product
             "ml"});
             this.cmb_Unit.Location = new System.Drawing.Point(833, 23);
             this.cmb_Unit.Name = "cmb_Unit";
-            this.cmb_Unit.Size = new System.Drawing.Size(96, 37);
+            this.cmb_Unit.Size = new System.Drawing.Size(126, 37);
             this.cmb_Unit.TabIndex = 20;
             // 
             // lbl_Unit

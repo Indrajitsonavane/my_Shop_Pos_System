@@ -1,12 +1,15 @@
-﻿using System;
+﻿using My_Shop_Billing_System.Model;
+using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Text;
+using System.Text.Json;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+
 
 
 
@@ -108,6 +111,32 @@ namespace My_Shop_Billing_System.Helper
                     ResetControls(c);
             }
         }
+
+
+        public static class JsonHelper
+        {
+            public static void Loaditems(ComboBox cmb , string pat)
+            {
+                string path = Path.Combine(Application.StartupPath, pat);
+
+                if (!File.Exists(path))
+                {
+                    MessageBox.Show(".json not found.");
+                    MessageBox.Show(path);
+                    return;
+                }
+
+                string json = File.ReadAllText(path);
+
+                List<Bank> data = JsonSerializer.Deserialize<List<Bank>>(json);
+
+                cmb.DataSource = data;
+                cmb.DisplayMember = "Name";
+                cmb.ValueMember = "Id";
+                cmb.SelectedIndex = -1;
+            }
+        }
+
 
 
 
