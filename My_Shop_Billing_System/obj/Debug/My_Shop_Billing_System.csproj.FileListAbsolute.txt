@@ -124,3 +124,7 @@ D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Sh
 D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\obj\Debug\My_Shop_.61B25315.Up2Date
 D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\json\banks.json
 D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\json\units.json
+D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\zxing.dll
+D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\zxing.presentation.dll
+D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\zxing.xml
+D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\zxing.presentation.xml

@@ -29,6 +29,7 @@ namespace My_Shop_Billing_System.Forms.Category
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             this.lbl_Header = new System.Windows.Forms.Label();
             this.lbl_Date = new System.Windows.Forms.Label();
             this.tb_Bink_Details = new System.Windows.Forms.Panel();
@@ -42,7 +43,10 @@ namespace My_Shop_Billing_System.Forms.Category
             this.tab_Pag = new System.Windows.Forms.TabPage();
             this.gb_Add_Add_Marchant_Details = new System.Windows.Forms.GroupBox();
             this.gb_View_Supplier = new System.Windows.Forms.GroupBox();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.dgv_Category = new System.Windows.Forms.DataGridView();
+            this.ID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.category_name = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.supplier_name = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btn_Add = new System.Windows.Forms.Button();
             this.tb_Category_Name = new System.Windows.Forms.TextBox();
@@ -59,7 +63,7 @@ namespace My_Shop_Billing_System.Forms.Category
             this.tab_Pag.SuspendLayout();
             this.gb_Add_Add_Marchant_Details.SuspendLayout();
             this.gb_View_Supplier.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_Category)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -106,6 +110,7 @@ namespace My_Shop_Billing_System.Forms.Category
             this.dtp_Category_Date.Dock = System.Windows.Forms.DockStyle.Right;
             this.dtp_Category_Date.Enabled = false;
             this.dtp_Category_Date.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtp_Category_Date.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dtp_Category_Date.Location = new System.Drawing.Point(1376, 0);
             this.dtp_Category_Date.Name = "dtp_Category_Date";
             this.dtp_Category_Date.Size = new System.Drawing.Size(190, 26);
@@ -218,7 +223,7 @@ namespace My_Shop_Billing_System.Forms.Category
             // 
             // gb_View_Supplier
             // 
-            this.gb_View_Supplier.Controls.Add(this.dataGridView1);
+            this.gb_View_Supplier.Controls.Add(this.dgv_Category);
             this.gb_View_Supplier.Dock = System.Windows.Forms.DockStyle.Top;
             this.gb_View_Supplier.Location = new System.Drawing.Point(4, 162);
             this.gb_View_Supplier.Name = "gb_View_Supplier";
@@ -226,17 +231,45 @@ namespace My_Shop_Billing_System.Forms.Category
             this.gb_View_Supplier.TabIndex = 32;
             this.gb_View_Supplier.TabStop = false;
             // 
-            // dataGridView1
+            // dgv_Category
             // 
-            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridView1.Location = new System.Drawing.Point(3, 20);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(1369, 270);
-            this.dataGridView1.TabIndex = 0;
+            this.dgv_Category.AllowUserToAddRows = false;
+            this.dgv_Category.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.TopLeft;
+            this.dgv_Category.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgv_Category.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgv_Category.BackgroundColor = System.Drawing.Color.White;
+            this.dgv_Category.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgv_Category.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.ID,
+            this.category_name,
+            this.supplier_name});
+            this.dgv_Category.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgv_Category.Location = new System.Drawing.Point(3, 20);
+            this.dgv_Category.Name = "dgv_Category";
+            this.dgv_Category.RowHeadersWidth = 51;
+            this.dgv_Category.RowTemplate.Height = 24;
+            this.dgv_Category.Size = new System.Drawing.Size(1369, 270);
+            this.dgv_Category.TabIndex = 0;
+            this.dgv_Category.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_Category_CellContentClick);
+            // 
+            // ID
+            // 
+            this.ID.HeaderText = "cat ID";
+            this.ID.MinimumWidth = 6;
+            this.ID.Name = "ID";
+            // 
+            // category_name
+            // 
+            this.category_name.HeaderText = "Category Name";
+            this.category_name.MinimumWidth = 6;
+            this.category_name.Name = "category_name";
+            // 
+            // supplier_name
+            // 
+            this.supplier_name.HeaderText = "Supplier Name";
+            this.supplier_name.MinimumWidth = 6;
+            this.supplier_name.Name = "supplier_name";
             // 
             // groupBox1
             // 
@@ -266,6 +299,7 @@ namespace My_Shop_Billing_System.Forms.Category
             this.btn_Add.TabIndex = 30;
             this.btn_Add.Text = "ADD";
             this.btn_Add.UseVisualStyleBackColor = false;
+            this.btn_Add.Click += new System.EventHandler(this.btn_Add_Click);
             // 
             // tb_Category_Name
             // 
@@ -346,6 +380,7 @@ namespace My_Shop_Billing_System.Forms.Category
             this.btn_Submit.TabIndex = 7;
             this.btn_Submit.Text = "Submit";
             this.btn_Submit.UseVisualStyleBackColor = false;
+            this.btn_Submit.Click += new System.EventHandler(this.btn_Submit_Click);
             // 
             // btn_Refresh
             // 
@@ -380,7 +415,7 @@ namespace My_Shop_Billing_System.Forms.Category
             this.tab_Pag.ResumeLayout(false);
             this.gb_Add_Add_Marchant_Details.ResumeLayout(false);
             this.gb_View_Supplier.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_Category)).EndInit();
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ResumeLayout(false);
@@ -409,9 +444,12 @@ namespace My_Shop_Billing_System.Forms.Category
         private System.Windows.Forms.Label lbl_Category_ID;
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.GroupBox gb_View_Supplier;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgv_Category;
         private System.Windows.Forms.Button btn_Add;
         private System.Windows.Forms.Button btn_Import;
         private System.Windows.Forms.Button btn_Edit;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ID;
+        private System.Windows.Forms.DataGridViewTextBoxColumn category_name;
+        private System.Windows.Forms.DataGridViewTextBoxColumn supplier_name;
     }
 }

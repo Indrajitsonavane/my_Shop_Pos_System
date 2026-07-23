@@ -34,10 +34,11 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Bink_Details = new System.Windows.Forms.Panel();
             this.dtp_Merchant_Date = new System.Windows.Forms.DateTimePicker();
             this.gb_Export = new System.Windows.Forms.GroupBox();
+            this.btn_brows = new System.Windows.Forms.Button();
             this.Pb_Shop_Logo = new System.Windows.Forms.PictureBox();
             this.gb_Add_Add_Marchant_Details = new System.Windows.Forms.GroupBox();
             this.lblb_FSSAI_No = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.tb_fssai_no = new System.Windows.Forms.TextBox();
             this.lbl_GSTIN = new System.Windows.Forms.Label();
             this.gb_Account_Details = new System.Windows.Forms.GroupBox();
             this.lbl_IFSC_Code = new System.Windows.Forms.Label();
@@ -52,7 +53,6 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Account_Name = new System.Windows.Forms.TextBox();
             this.tb_GSTIN = new System.Windows.Forms.TextBox();
             this.lbl_Shop_ID = new System.Windows.Forms.Label();
-            this.cmb_City_Name = new System.Windows.Forms.ComboBox();
             this.lbl_City = new System.Windows.Forms.Label();
             this.tb_Shop_ID = new System.Windows.Forms.TextBox();
             this.lbl_Shop_Name = new System.Windows.Forms.Label();
@@ -67,7 +67,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.btn_Refresh = new System.Windows.Forms.Button();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tab_Pag = new System.Windows.Forms.TabPage();
-            this.btn_brows = new System.Windows.Forms.Button();
+            this.tb_city = new System.Windows.Forms.TextBox();
             this.tb_Bink_Details.SuspendLayout();
             this.gb_Export.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.Pb_Shop_Logo)).BeginInit();
@@ -136,6 +136,20 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.gb_Export.TabIndex = 23;
             this.gb_Export.TabStop = false;
             // 
+            // btn_brows
+            // 
+            this.btn_brows.BackColor = System.Drawing.SystemColors.MenuHighlight;
+            this.btn_brows.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btn_brows.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_brows.ForeColor = System.Drawing.Color.White;
+            this.btn_brows.Location = new System.Drawing.Point(65, 311);
+            this.btn_brows.Name = "btn_brows";
+            this.btn_brows.Size = new System.Drawing.Size(242, 46);
+            this.btn_brows.TabIndex = 20;
+            this.btn_brows.Text = "Brows";
+            this.btn_brows.UseVisualStyleBackColor = false;
+            this.btn_brows.Click += new System.EventHandler(this.btn_brows_Click);
+            // 
             // Pb_Shop_Logo
             // 
             this.Pb_Shop_Logo.BackColor = System.Drawing.SystemColors.Control;
@@ -150,13 +164,13 @@ namespace My_Shop_Billing_System.Forms.Shop
             // gb_Add_Add_Marchant_Details
             // 
             this.gb_Add_Add_Marchant_Details.BackColor = System.Drawing.Color.White;
+            this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_city);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lblb_FSSAI_No);
-            this.gb_Add_Add_Marchant_Details.Controls.Add(this.textBox1);
+            this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_fssai_no);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lbl_GSTIN);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.gb_Account_Details);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_GSTIN);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lbl_Shop_ID);
-            this.gb_Add_Add_Marchant_Details.Controls.Add(this.cmb_City_Name);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lbl_City);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_Shop_ID);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lbl_Shop_Name);
@@ -191,17 +205,17 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.lblb_FSSAI_No.TabIndex = 39;
             this.lblb_FSSAI_No.Text = "FSSAI No:";
             // 
-            // textBox1
+            // tb_fssai_no
             // 
-            this.textBox1.BackColor = System.Drawing.SystemColors.Info;
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(869, 216);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4);
-            this.textBox1.MaxLength = 10;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(297, 34);
-            this.textBox1.TabIndex = 40;
-            this.textBox1.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
+            this.tb_fssai_no.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_fssai_no.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_fssai_no.Location = new System.Drawing.Point(869, 216);
+            this.tb_fssai_no.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_fssai_no.MaxLength = 10;
+            this.tb_fssai_no.Name = "tb_fssai_no";
+            this.tb_fssai_no.Size = new System.Drawing.Size(297, 34);
+            this.tb_fssai_no.TabIndex = 40;
+            this.tb_fssai_no.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             // 
             // lbl_GSTIN
             // 
@@ -369,17 +383,6 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.lbl_Shop_ID.TabIndex = 37;
             this.lbl_Shop_ID.Text = "Shop ID :";
             // 
-            // cmb_City_Name
-            // 
-            this.cmb_City_Name.BackColor = System.Drawing.SystemColors.Info;
-            this.cmb_City_Name.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmb_City_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmb_City_Name.FormattingEnabled = true;
-            this.cmb_City_Name.Location = new System.Drawing.Point(289, 221);
-            this.cmb_City_Name.Name = "cmb_City_Name";
-            this.cmb_City_Name.Size = new System.Drawing.Size(297, 34);
-            this.cmb_City_Name.TabIndex = 29;
-            // 
             // lbl_City
             // 
             this.lbl_City.AutoSize = true;
@@ -507,6 +510,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.btn_Submit.TabIndex = 7;
             this.btn_Submit.Text = "Submit";
             this.btn_Submit.UseVisualStyleBackColor = false;
+            this.btn_Submit.Click += new System.EventHandler(this.btn_Submit_Click);
             // 
             // btn_Refresh
             // 
@@ -543,18 +547,17 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tab_Pag.Text = "Add Shop";
             this.tab_Pag.UseVisualStyleBackColor = true;
             // 
-            // btn_brows
+            // tb_city
             // 
-            this.btn_brows.BackColor = System.Drawing.SystemColors.MenuHighlight;
-            this.btn_brows.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn_brows.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_brows.ForeColor = System.Drawing.Color.White;
-            this.btn_brows.Location = new System.Drawing.Point(65, 311);
-            this.btn_brows.Name = "btn_brows";
-            this.btn_brows.Size = new System.Drawing.Size(242, 46);
-            this.btn_brows.TabIndex = 20;
-            this.btn_brows.Text = "Brows";
-            this.btn_brows.UseVisualStyleBackColor = false;
+            this.tb_city.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_city.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_city.Location = new System.Drawing.Point(289, 221);
+            this.tb_city.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_city.MaxLength = 120;
+            this.tb_city.Name = "tb_city";
+            this.tb_city.Size = new System.Drawing.Size(297, 36);
+            this.tb_city.TabIndex = 41;
+            this.tb_city.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // frm_Add_Shop
             // 
@@ -569,6 +572,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add Shop";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.Load += new System.EventHandler(this.frm_Add_Shop_Load);
             this.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             this.tb_Bink_Details.ResumeLayout(false);
             this.tb_Bink_Details.PerformLayout();
@@ -619,11 +623,11 @@ namespace My_Shop_Billing_System.Forms.Shop
         private System.Windows.Forms.TextBox tb_Account_Name;
         private System.Windows.Forms.Label lbl_GSTIN;
         private System.Windows.Forms.TextBox tb_GSTIN;
-        private System.Windows.Forms.ComboBox cmb_City_Name;
         private System.Windows.Forms.Label lbl_City;
         private System.Windows.Forms.PictureBox Pb_Shop_Logo;
         private System.Windows.Forms.Label lblb_FSSAI_No;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox tb_fssai_no;
         private System.Windows.Forms.Button btn_brows;
+        private System.Windows.Forms.TextBox tb_city;
     }
 }

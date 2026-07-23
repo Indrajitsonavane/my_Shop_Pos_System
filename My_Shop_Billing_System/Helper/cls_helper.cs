@@ -11,12 +11,15 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 
 
-
-
 namespace My_Shop_Billing_System.Helper
 {
     internal class  cls_helper
     {
+
+       public bool flag_barcode = true;
+        public static string barcode_text;
+
+
         public static void KeyPress_Only_Numric(object sender, KeyPressEventArgs e) // KEYPRESS 
         {
             if (!(char.IsDigit(e.KeyChar) || e.KeyChar == (char)Keys.Back))
@@ -35,34 +38,41 @@ namespace My_Shop_Billing_System.Helper
 
         public static int Auto_Incr(string Table_Name, string ColName, int Spt) // AUTOINCRIMENT
         {
-            Model.cls_connection.Con_Open();
-
             int Cnt = 0;
-
-            SqlCommand Cmd = new SqlCommand();
-
-            Cmd.Connection = Model.cls_connection.Con;
-            Cmd.CommandText = "Select Count(*) From " + Table_Name + "";
-
-            Cnt = Convert.ToInt32(Cmd.ExecuteScalar());
-
-            if (Cnt > 0)
+            try
             {
-                Cmd.Dispose();
+
+                Model.cls_connection.Con_Open();
+                SqlCommand Cmd = new SqlCommand();
 
                 Cmd.Connection = Model.cls_connection.Con;
-                Cmd.CommandText = "Select Max(" + ColName + ") From " + Table_Name + "";
+                Cmd.CommandText = "Select Count(*) From " + Table_Name + "";
 
                 Cnt = Convert.ToInt32(Cmd.ExecuteScalar());
 
-                Cnt += 1;
-            }
-            else
-            {
-                Cnt = Spt;
-            }
+                if (Cnt > 0)
+                {
+                    Cmd.Dispose();
 
-            Model.cls_connection.Con_Close();
+                    Cmd.Connection = Model.cls_connection.Con;
+                    Cmd.CommandText = "Select Max(" + ColName + ") From " + Table_Name + "";
+
+                    Cnt = Convert.ToInt32(Cmd.ExecuteScalar());
+
+                    Cnt += 1;
+                }
+                else
+                {
+                    Cnt = Spt;
+                }
+
+                Model.cls_connection.Con_Close();
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
 
             return Cnt;
         }
@@ -72,18 +82,28 @@ namespace My_Shop_Billing_System.Helper
         {
             int id = 0;
 
-            Model.cls_connection.Con.Open();
+            try
+            {
 
-            SqlCommand Cmd = new SqlCommand();
+                Model.cls_connection.Con.Open();
 
-            Cmd.Connection= Model.cls_connection.Con;
+                SqlCommand Cmd = new SqlCommand();
 
-            Cmd.CommandText = quary ;
+                Cmd.Connection = Model.cls_connection.Con;
 
-           id = Convert.ToInt32(Cmd.ExecuteScalar());
+                Cmd.CommandText = quary;
+
+                id = Convert.ToInt32(Cmd.ExecuteScalar());
 
 
-            Model.cls_connection.Con_Close();
+                Model.cls_connection.Con_Close();
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+
             return id;
         }
 

@@ -47,7 +47,6 @@ namespace My_Shop_Billing_System.Forms.Product
             this.unit = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.mrp = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.bercode = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.delete = new System.Windows.Forms.DataGridViewButtonColumn();
             this.gb_Add_Produt = new System.Windows.Forms.GroupBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btn_Add = new System.Windows.Forms.Button();
@@ -160,14 +159,14 @@ namespace My_Shop_Billing_System.Forms.Product
             // 
             this.dgv_add_product.AllowUserToAddRows = false;
             this.dgv_add_product.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.TopLeft;
             dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Tai Le", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dgv_add_product.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgv_add_product.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgv_add_product.BackgroundColor = System.Drawing.Color.White;
             dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
             dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.WindowText;
             dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
@@ -183,8 +182,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.opening_stock,
             this.unit,
             this.mrp,
-            this.bercode,
-            this.delete});
+            this.bercode});
             this.dgv_add_product.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgv_add_product.Location = new System.Drawing.Point(3, 20);
             this.dgv_add_product.Name = "dgv_add_product";
@@ -256,12 +254,6 @@ namespace My_Shop_Billing_System.Forms.Product
             this.bercode.MinimumWidth = 6;
             this.bercode.Name = "bercode";
             // 
-            // delete
-            // 
-            this.delete.HeaderText = "DELETE";
-            this.delete.MinimumWidth = 6;
-            this.delete.Name = "delete";
-            // 
             // gb_Add_Produt
             // 
             this.gb_Add_Produt.Controls.Add(this.groupBox1);
@@ -332,6 +324,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.btn_Genrate_Barcode.TabIndex = 33;
             this.btn_Genrate_Barcode.Text = "Genrate Barcode";
             this.btn_Genrate_Barcode.UseVisualStyleBackColor = false;
+            this.btn_Genrate_Barcode.Click += new System.EventHandler(this.btn_Genrate_Barcode_Click);
             // 
             // cmb_supplier_Name
             // 
@@ -434,6 +427,8 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_Barcode.Name = "tb_Barcode";
             this.tb_Barcode.Size = new System.Drawing.Size(261, 36);
             this.tb_Barcode.TabIndex = 34;
+            this.tb_Barcode.TextChanged += new System.EventHandler(this.tb_Barcode_TextChanged);
+            this.tb_Barcode.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Barcode_KeyPress);
             // 
             // lbl_Opening_Stock
             // 
@@ -737,6 +732,5 @@ namespace My_Shop_Billing_System.Forms.Product
         private System.Windows.Forms.DataGridViewTextBoxColumn unit;
         private System.Windows.Forms.DataGridViewTextBoxColumn mrp;
         private System.Windows.Forms.DataGridViewTextBoxColumn bercode;
-        private System.Windows.Forms.DataGridViewButtonColumn delete;
     }
 }
