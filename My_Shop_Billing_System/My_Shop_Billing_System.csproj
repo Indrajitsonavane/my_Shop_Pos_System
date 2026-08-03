@@ -84,7 +84,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="controller\cls_product.cs" />
     <Compile Include="Forms\Brcode\frm_Barcode_Genration.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -102,6 +101,12 @@
     </Compile>
     <Compile Include="Forms\Category\frm_View_Category.Designer.cs">
       <DependentUpon>frm_View_Category.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frm_Helper\frm_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frm_Helper\frm_Search.Designer.cs">
+      <DependentUpon>frm_Search.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\POS\frm_Add_Sales.cs">
       <SubType>Form</SubType>
@@ -205,6 +210,7 @@
     <Compile Include="frm_MDI.Designer.cs">
       <DependentUpon>frm_MDI.cs</DependentUpon>
     </Compile>
+    <Compile Include="Helper\cls_global_search.cs" />
     <Compile Include="Helper\cls_helper.cs" />
     <Compile Include="json_class\cls_bink.cs" />
     <Compile Include="json_class\cls_units.cs" />
@@ -220,6 +226,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Category\frm_View_Category.resx">
       <DependentUpon>frm_View_Category.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frm_Helper\frm_Search.resx">
+      <DependentUpon>frm_Search.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\POS\frm_Add_Sales.resx">
       <DependentUpon>frm_Add_Sales.cs</DependentUpon>

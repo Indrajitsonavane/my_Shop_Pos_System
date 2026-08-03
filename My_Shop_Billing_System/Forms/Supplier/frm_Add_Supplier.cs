@@ -17,7 +17,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
         {
             InitializeComponent();
 
-            tb_Supplier_ID.Text = Convert.ToString(Helper.cls_helper.Auto_Incr("Supplier_Details", "Supplier_ID", 1));
+            tb_Supplier_ID.Text = Convert.ToString(My_Shop_Billing_System.Helper.cls_helper.Auto_Incr("Supplier_Details", "Supplier_ID", 1));
         }
 
 
@@ -66,7 +66,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
                 Model.cls_execute_function.Excuteint(quary);
                 Model.cls_execute_function.Excuteint(quary1);
 
-                Helper.cls_helper.ResetControls(this);
+                My_Shop_Billing_System.Helper.cls_helper.ResetControls(this);
                 this.OnLoad(EventArgs.Empty);
 
                 MessageBox.Show("information" , "save successful" , MessageBoxButtons.YesNo , MessageBoxIcon.Information);
@@ -86,12 +86,12 @@ namespace My_Shop_Billing_System.Forms.Supplier
 
         private void tb_Supplier_Name_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Text(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Text(sender, e);
         }
 
         private void tb_Supplier_Mobile_No_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Numric(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Numric(sender, e);
         }
 
         private void tb_Branch_TextChanged(object sender, EventArgs e)
@@ -101,7 +101,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
 
         private void tb_Branch_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Text(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Text(sender, e);
 
         }
     }

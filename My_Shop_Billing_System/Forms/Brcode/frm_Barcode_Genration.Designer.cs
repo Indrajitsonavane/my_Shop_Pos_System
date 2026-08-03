@@ -36,9 +36,9 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.tb_Product_Name = new System.Windows.Forms.TextBox();
             this.lbl_BarcodeID = new System.Windows.Forms.Label();
             this.lbl_Product_Name = new System.Windows.Forms.Label();
-            this.tb_Catagory_ID = new System.Windows.Forms.TextBox();
+            this.tb_Barcode_ID = new System.Windows.Forms.TextBox();
             this.pb_Barcode_Image = new System.Windows.Forms.PictureBox();
-            this.btn_generate = new System.Windows.Forms.Button();
+            this.btn_save = new System.Windows.Forms.Button();
             this.btn_Close = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pb_Barcode_Image)).BeginInit();
             this.SuspendLayout();
@@ -82,6 +82,7 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.tb_Barcode_text.Name = "tb_Barcode_text";
             this.tb_Barcode_text.Size = new System.Drawing.Size(227, 36);
             this.tb_Barcode_text.TabIndex = 52;
+            this.tb_Barcode_text.TextChanged += new System.EventHandler(this.tb_Barcode_text_TextChanged);
             // 
             // lbl_Barcode_Text
             // 
@@ -128,17 +129,17 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.lbl_Product_Name.TabIndex = 50;
             this.lbl_Product_Name.Text = "Product Name :";
             // 
-            // tb_Catagory_ID
+            // tb_Barcode_ID
             // 
-            this.tb_Catagory_ID.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Catagory_ID.Enabled = false;
-            this.tb_Catagory_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Catagory_ID.Location = new System.Drawing.Point(788, 28);
-            this.tb_Catagory_ID.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Catagory_ID.MaxLength = 5;
-            this.tb_Catagory_ID.Name = "tb_Catagory_ID";
-            this.tb_Catagory_ID.Size = new System.Drawing.Size(227, 36);
-            this.tb_Catagory_ID.TabIndex = 48;
+            this.tb_Barcode_ID.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Barcode_ID.Enabled = false;
+            this.tb_Barcode_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Barcode_ID.Location = new System.Drawing.Point(788, 28);
+            this.tb_Barcode_ID.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Barcode_ID.MaxLength = 5;
+            this.tb_Barcode_ID.Name = "tb_Barcode_ID";
+            this.tb_Barcode_ID.Size = new System.Drawing.Size(227, 36);
+            this.tb_Barcode_ID.TabIndex = 48;
             // 
             // pb_Barcode_Image
             // 
@@ -150,19 +151,19 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.pb_Barcode_Image.TabIndex = 47;
             this.pb_Barcode_Image.TabStop = false;
             // 
-            // btn_generate
+            // btn_save
             // 
-            this.btn_generate.BackColor = System.Drawing.SystemColors.MenuHighlight;
-            this.btn_generate.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn_generate.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_generate.ForeColor = System.Drawing.Color.White;
-            this.btn_generate.Location = new System.Drawing.Point(334, 259);
-            this.btn_generate.Name = "btn_generate";
-            this.btn_generate.Size = new System.Drawing.Size(143, 54);
-            this.btn_generate.TabIndex = 57;
-            this.btn_generate.Text = "Generate";
-            this.btn_generate.UseVisualStyleBackColor = false;
-            this.btn_generate.Click += new System.EventHandler(this.btn_generate_Click);
+            this.btn_save.BackColor = System.Drawing.SystemColors.MenuHighlight;
+            this.btn_save.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btn_save.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_save.ForeColor = System.Drawing.Color.White;
+            this.btn_save.Location = new System.Drawing.Point(334, 259);
+            this.btn_save.Name = "btn_save";
+            this.btn_save.Size = new System.Drawing.Size(143, 54);
+            this.btn_save.TabIndex = 57;
+            this.btn_save.Text = "Save";
+            this.btn_save.UseVisualStyleBackColor = false;
+            this.btn_save.Click += new System.EventHandler(this.btn_save_Click);
             // 
             // btn_Close
             // 
@@ -184,7 +185,7 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1043, 370);
             this.Controls.Add(this.btn_Close);
-            this.Controls.Add(this.btn_generate);
+            this.Controls.Add(this.btn_save);
             this.Controls.Add(this.btn_Download_);
             this.Controls.Add(this.btn_Refresh);
             this.Controls.Add(this.tb_Barcode_text);
@@ -192,7 +193,7 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.Controls.Add(this.tb_Product_Name);
             this.Controls.Add(this.lbl_BarcodeID);
             this.Controls.Add(this.lbl_Product_Name);
-            this.Controls.Add(this.tb_Catagory_ID);
+            this.Controls.Add(this.tb_Barcode_ID);
             this.Controls.Add(this.pb_Barcode_Image);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frm_Barcode_Genration";
@@ -215,9 +216,9 @@ namespace My_Shop_Billing_System.Forms.Brcode
         private System.Windows.Forms.TextBox tb_Product_Name;
         private System.Windows.Forms.Label lbl_BarcodeID;
         private System.Windows.Forms.Label lbl_Product_Name;
-        private System.Windows.Forms.TextBox tb_Catagory_ID;
+        private System.Windows.Forms.TextBox tb_Barcode_ID;
         private System.Windows.Forms.PictureBox pb_Barcode_Image;
-        private System.Windows.Forms.Button btn_generate;
+        private System.Windows.Forms.Button btn_save;
         private System.Windows.Forms.Button btn_Close;
     }
 }

@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using My_Shop_Billing_System.Helper;
 
 namespace My_Shop_Billing_System.Forms.Category
 {
@@ -19,7 +20,7 @@ namespace My_Shop_Billing_System.Forms.Category
 
         private void frm_Add_Category_Load(object sender, EventArgs e)
         {
-            tb_Catagory_ID.Text = Convert.ToString(Helper.cls_helper.Auto_Incr("Category_Details", "Category_ID", 1));
+            tb_Catagory_ID.Text = Convert.ToString(My_Shop_Billing_System.Helper.cls_helper.Auto_Incr("Category_Details", "Category_ID", 1));
 
             DataTable dt = Model.cls_execute_function.ExcuteDatatble("select Supplier_ID, Supplier_Name from Supplier_Details where Status = 1");
 
@@ -78,7 +79,7 @@ namespace My_Shop_Billing_System.Forms.Category
 
             string qurey_id = "select Supplier_ID from Supplier_Details where Supplier_Name = '" + dgv_Category.Rows[i].Cells[2].Value + "' and status = 1  ";
 
-          int id = Helper.cls_helper.Find_id(qurey_id);
+          int id = My_Shop_Billing_System.Helper.cls_helper.Find_id(qurey_id);
 
 
             if (tb_Catagory_ID.Text != "" )
@@ -95,7 +96,7 @@ namespace My_Shop_Billing_System.Forms.Category
              " , 1)");
                 }
 
-                Helper.cls_helper.ResetControls(this);
+                My_Shop_Billing_System.Helper.cls_helper.ResetControls(this);
                 this.OnLoad(EventArgs.Empty);
 
                 MessageBox.Show("information", "save successful", MessageBoxButtons.YesNo, MessageBoxIcon.Information);

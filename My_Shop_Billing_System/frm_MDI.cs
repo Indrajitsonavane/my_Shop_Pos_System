@@ -150,10 +150,13 @@ namespace My_Shop_Billing_System
         // for clear MDI Container
         public void Mdi_Clear()
         {
-
-            if (ActiveMdiChild != null)
+            foreach (Form childForm in this.MdiChildren)
             {
-                ActiveMdiChild.Close();
+                // Keep the active form open, close the rest
+                if (childForm != this.ActiveMdiChild)
+                {
+                    childForm.Close();
+                }
             }
         }
 

@@ -20,13 +20,13 @@ namespace My_Shop_Billing_System.Forms.Shop
 
         private void tb_Shop_Name_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Text(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Text(sender, e);
 
         }
 
         private void frm_Add_Shop_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Numric(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Numric(sender, e);
         }
 
         private void btn_Submit_Click(object sender, EventArgs e)
@@ -69,7 +69,7 @@ namespace My_Shop_Billing_System.Forms.Shop
                 Model.cls_execute_function.Excuteint(query);
                 Model.cls_execute_function.Excuteint(quary1);
 
-                Helper.cls_helper.ResetControls(this);
+                My_Shop_Billing_System.Helper.cls_helper.ResetControls(this);
                 this.OnLoad(EventArgs.Empty);
                 Pb_Shop_Logo.Image = null;
 
@@ -86,7 +86,7 @@ namespace My_Shop_Billing_System.Forms.Shop
 
         private void frm_Add_Shop_Load(object sender, EventArgs e)
         {
-            tb_Shop_ID.Text = Convert.ToString(Helper.cls_helper.Auto_Incr("Shop_Details", "Shop_ID", 1));
+            tb_Shop_ID.Text = Convert.ToString(My_Shop_Billing_System.Helper.cls_helper.Auto_Incr("Shop_Details", "Shop_ID", 1));
 
             JsonHelper.Loaditems(cmb_Bink_Name, "json/banks.json");
         }
@@ -105,6 +105,11 @@ namespace My_Shop_Billing_System.Forms.Shop
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btn_Refresh_Click(object sender, EventArgs e)
         {
 
         }

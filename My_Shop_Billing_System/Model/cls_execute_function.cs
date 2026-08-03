@@ -17,41 +17,27 @@ namespace My_Shop_Billing_System.Model
         public static DataTable ExcuteDatatble(string query)      //get data      
         {
 
-            DataTable dt = new DataTable();
-            try
-            {
+                DataTable dt = new DataTable();
+           
                 SqlDataAdapter adpter = new SqlDataAdapter(query, Model.cls_connection.Con);
 
-                adpter.Fill(dt);
- 
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message);
-
-            }
-             return dt;
+                adpter.Fill(dt);         
+                return dt;
         }
 
 
         public static int Excuteint(string query)                       //insret data
         {
             int Result = 0;
-            try
-            {
-                Model.cls_connection.Con.Open();
+            
+            Model.cls_connection.Con.Open();
 
-                SqlCommand cmd = new SqlCommand(query, Model.cls_connection.Con);
+            SqlCommand cmd = new SqlCommand(query, Model.cls_connection.Con);
 
-              Result = Convert.ToInt32(cmd.ExecuteScalar());
+            Result = Convert.ToInt32(cmd.ExecuteScalar());
 
-                Model.cls_connection.Con.Close();
-            }
-            catch (Exception ex)
-            {
-
-                MessageBox.Show(ex.Message);
-            }
+            Model.cls_connection.Con.Close();
+  
             return Result;
 
         }

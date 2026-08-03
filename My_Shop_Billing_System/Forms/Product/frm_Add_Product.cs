@@ -21,7 +21,7 @@ namespace My_Shop_Billing_System.Forms.Product
             btn_Genrate_Barcode.Enabled = true;
             JsonHelper.Loaditems(cmb_Unit , "json/units.json");
 
-            tb_Product_ID.Text = Convert.ToString(Helper.cls_helper.Auto_Incr("Product_Details", "Product_ID", 1));
+            tb_Product_ID.Text = Convert.ToString(My_Shop_Billing_System.Helper.cls_helper.Auto_Incr("Product_Details", "Product_ID", 1));
 
             DataTable dt = Model.cls_execute_function.ExcuteDatatble("select Category_Id, Category_Name from Category_Details where Status = 1");
 
@@ -39,17 +39,31 @@ namespace My_Shop_Billing_System.Forms.Product
 
         private void btn_Submit_Click(object sender, EventArgs e)
         {
-            string catq = "select category_id from Category_Details where Category_Name = '" + cmb_Category.Text + "'\r\n";
-            string supq = "select supplier_id from Supplier_Details where Supplier_Name = '" + cmb_supplier_Name.Text + "'";
+            int i = 0;
 
-            string query = "insert into Product_Details " +
-                " (Product_ID , Category_ID ,  Supplier_ID , Product_Name , Purchase_price ,  Sale_Price , Opening_Stock , Unit , MRP , RegDate)" +
-                " values ()";
+            int cat_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select category_id from Category_Details where Category_Name = '" + cmb_Category.Text + "'");
+            int sup_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select supplier_id from Supplier_Details where Supplier_Name = '" + cmb_supplier_Name.Text + "'");
+            int bar_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select max(Barcode_ID) from Barcode");
 
 
-            controller.cls_product obj = new controller.cls_product();
-            // obj.inseart_product(query);
+            for (i = 0; i <= dgv_add_product.Rows.Count -1 ; i++)
+            {
+                Model.cls_execute_function.Excuteint("insert into Product_Details " +
+                " (Product_ID , Category_ID ,  Supplier_ID , Barcode_id, Product_Name , Purchase_price ,  Sale_Price , Current_Stock , Unit , MRP , RegDate)" +
+                " values ('" + dgv_add_product.Rows[i].Cells[0].Value + "' " +
+                ", '" + cat_id + "' " +
+                ", '" + sup_id + "' " +
+                ", '" + bar_id + "' " +
+                ", '" + dgv_add_product.Rows[i].Cells[1].Value + "' " +
+                ", '" + dgv_add_product.Rows[i].Cells[3].Value + "' " +
+                ", '" + dgv_add_product.Rows[i].Cells[4].Value + "' " +
+                ", '" + dgv_add_product.Rows[i].Cells[5].Value + "' " +
+                ", '" + dgv_add_product.Rows[i].Cells[6].Value + "' " +
+                ", '" + dgv_add_product.Rows[i].Cells[7].Value + "' " +
+                ", '" + dtp_Product_Date.Value +"')");
 
+
+            }
 
         }
 
@@ -99,22 +113,22 @@ namespace My_Shop_Billing_System.Forms.Product
        
         private void tb_Product_Name_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Text(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Text(sender, e);
         }
 
         private void tb_Purchase_Price_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Numric(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Numric(sender, e);
         }
 
         private void tb_Sales_Prise_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Numric(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Numric(sender, e);
         }
 
         private void tb_MRP_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Helper.cls_helper.KeyPress_Only_Numric(sender, e);
+            My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Numric(sender, e);
         }
 
         private void dgv_add_product_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -122,7 +136,7 @@ namespace My_Shop_Billing_System.Forms.Product
             if (dgv_add_product.Rows.Count > -1)
             {
                 dgv_add_product.Rows.RemoveAt(e.RowIndex);
-                Helper.cls_helper.ResetControls(this);
+                My_Shop_Billing_System.Helper.cls_helper.ResetControls(this);
             }
 
         }
@@ -140,11 +154,11 @@ namespace My_Shop_Billing_System.Forms.Product
 
                 this.Enabled = false;
 
-                Forms.Brcode.frm_Barcode_Genration obj = new Brcode.frm_Barcode_Genration(tb_Product_Name.Text);
+                Forms.Brcode.frm_Barcode_Genration obj = new Brcode.frm_Barcode_Genration(tb_Product_Name.Text ,Convert.ToInt16(tb_Product_ID.Text));
                 obj.Show();
 
 
-                Helper.cls_helper obj1 = new Helper.cls_helper();
+                My_Shop_Billing_System.Helper.cls_helper obj1 = new My_Shop_Billing_System.Helper.cls_helper();
 
                 if (obj1.flag_barcode == true)
                 {
@@ -152,7 +166,7 @@ namespace My_Shop_Billing_System.Forms.Product
                 }
 
 
-                tb_Barcode.Text = Helper.cls_helper.barcode_text;
+                tb_Barcode.Text = My_Shop_Billing_System.Helper.cls_helper.barcode_text;
                 
             }
             else
@@ -164,11 +178,11 @@ namespace My_Shop_Billing_System.Forms.Product
 
         private void tb_Barcode_TextChanged(object sender, EventArgs e)
         {
-            btn_Genrate_Barcode.Enabled = false;
+           // btn_Genrate_Barcode.Enabled = false;
         }
 
         private DateTime lastKeyTime = DateTime.MinValue;
-        private const int MaxIntervalMs = 10; // tune this for your scanner's speed
+        private const int MaxIntervalMs = 5; // tune this for your scanner's speed
 
 
         private void tb_Barcode_KeyPress(object sender, KeyPressEventArgs e)
@@ -177,8 +191,14 @@ namespace My_Shop_Billing_System.Forms.Product
             var elapsed = (now - lastKeyTime).TotalMilliseconds;
             lastKeyTime = now;
 
+
+            if (e.KeyChar == (char)Keys.Back)
+            {
+                e.Handled = true;
+            }
+
             // Allow Enter (most scanners send Enter at the end) 
-            if (e.KeyChar == (char)Keys.Return)
+            if (e.KeyChar == (char)Keys.Return )
                 return;
 
             // If the gap since the last keystroke is too long, it's a human -> block it

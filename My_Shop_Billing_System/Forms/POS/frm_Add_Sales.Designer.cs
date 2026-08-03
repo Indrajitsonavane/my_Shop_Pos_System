@@ -44,7 +44,7 @@ namespace My_Shop_Billing_System.Forms.POS
             this.lbl_Bill = new System.Windows.Forms.Label();
             this.btn_Submit = new System.Windows.Forms.Button();
             this.gb_gread = new System.Windows.Forms.GroupBox();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.dgv_bill = new System.Windows.Forms.DataGridView();
             this.gb_Add_Customer = new System.Windows.Forms.GroupBox();
             this.lbl_resent_Bill = new System.Windows.Forms.Label();
             this.tb_Recent_Bill = new System.Windows.Forms.TextBox();
@@ -76,7 +76,7 @@ namespace My_Shop_Billing_System.Forms.POS
             this.gb_Add_Add_Marchant_Details.SuspendLayout();
             this.gb_Total_Bill.SuspendLayout();
             this.gb_gread.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_bill)).BeginInit();
             this.gb_Add_Customer.SuspendLayout();
             this.gb_Manu.SuspendLayout();
             this.lbl_Recent_Bill.SuspendLayout();
@@ -258,7 +258,7 @@ namespace My_Shop_Billing_System.Forms.POS
             // 
             // gb_gread
             // 
-            this.gb_gread.Controls.Add(this.dataGridView1);
+            this.gb_gread.Controls.Add(this.dgv_bill);
             this.gb_gread.Dock = System.Windows.Forms.DockStyle.Fill;
             this.gb_gread.Location = new System.Drawing.Point(4, 144);
             this.gb_gread.Name = "gb_gread";
@@ -266,17 +266,19 @@ namespace My_Shop_Billing_System.Forms.POS
             this.gb_gread.TabIndex = 28;
             this.gb_gread.TabStop = false;
             // 
-            // dataGridView1
+            // dgv_bill
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridView1.Location = new System.Drawing.Point(3, 20);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(1574, 496);
-            this.dataGridView1.TabIndex = 0;
-            this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
+            this.dgv_bill.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgv_bill.BackgroundColor = System.Drawing.Color.White;
+            this.dgv_bill.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgv_bill.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgv_bill.Location = new System.Drawing.Point(3, 20);
+            this.dgv_bill.Name = "dgv_bill";
+            this.dgv_bill.RowHeadersWidth = 51;
+            this.dgv_bill.RowTemplate.Height = 24;
+            this.dgv_bill.Size = new System.Drawing.Size(1574, 496);
+            this.dgv_bill.TabIndex = 0;
+            this.dgv_bill.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
             // gb_Add_Customer
             // 
@@ -613,7 +615,7 @@ namespace My_Shop_Billing_System.Forms.POS
             this.gb_Total_Bill.ResumeLayout(false);
             this.gb_Total_Bill.PerformLayout();
             this.gb_gread.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_bill)).EndInit();
             this.gb_Add_Customer.ResumeLayout(false);
             this.gb_Add_Customer.PerformLayout();
             this.gb_Manu.ResumeLayout(false);
@@ -634,7 +636,7 @@ namespace My_Shop_Billing_System.Forms.POS
         private System.Windows.Forms.DateTimePicker dtp_Merchant_Date;
         private System.Windows.Forms.Label lbl_Date;
         private System.Windows.Forms.GroupBox gb_gread;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgv_bill;
         private System.Windows.Forms.GroupBox gb_Add_Customer;
         private System.Windows.Forms.Label lbl_Tot_Bills_Today;
         private System.Windows.Forms.TextBox tb_Tot_Bills_Today;

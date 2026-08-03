@@ -166,7 +166,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.dgv_add_product.BackgroundColor = System.Drawing.Color.White;
             dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
             dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.WindowText;
             dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
@@ -627,6 +627,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.dtp_Product_Date.Dock = System.Windows.Forms.DockStyle.Right;
             this.dtp_Product_Date.Enabled = false;
             this.dtp_Product_Date.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtp_Product_Date.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dtp_Product_Date.Location = new System.Drawing.Point(1376, 0);
             this.dtp_Product_Date.Name = "dtp_Product_Date";
             this.dtp_Product_Date.Size = new System.Drawing.Size(190, 26);

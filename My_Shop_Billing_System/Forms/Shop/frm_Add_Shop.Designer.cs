@@ -37,6 +37,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.btn_brows = new System.Windows.Forms.Button();
             this.Pb_Shop_Logo = new System.Windows.Forms.PictureBox();
             this.gb_Add_Add_Marchant_Details = new System.Windows.Forms.GroupBox();
+            this.tb_city = new System.Windows.Forms.TextBox();
             this.lblb_FSSAI_No = new System.Windows.Forms.Label();
             this.tb_fssai_no = new System.Windows.Forms.TextBox();
             this.lbl_GSTIN = new System.Windows.Forms.Label();
@@ -67,7 +68,6 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.btn_Refresh = new System.Windows.Forms.Button();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tab_Pag = new System.Windows.Forms.TabPage();
-            this.tb_city = new System.Windows.Forms.TextBox();
             this.tb_Bink_Details.SuspendLayout();
             this.gb_Export.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.Pb_Shop_Logo)).BeginInit();
@@ -193,6 +193,18 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.gb_Add_Add_Marchant_Details.Size = new System.Drawing.Size(1566, 633);
             this.gb_Add_Add_Marchant_Details.TabIndex = 12;
             this.gb_Add_Add_Marchant_Details.TabStop = false;
+            // 
+            // tb_city
+            // 
+            this.tb_city.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_city.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_city.Location = new System.Drawing.Point(289, 221);
+            this.tb_city.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_city.MaxLength = 120;
+            this.tb_city.Name = "tb_city";
+            this.tb_city.Size = new System.Drawing.Size(297, 36);
+            this.tb_city.TabIndex = 41;
+            this.tb_city.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // lblb_FSSAI_No
             // 
@@ -524,6 +536,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.btn_Refresh.TabIndex = 8;
             this.btn_Refresh.Text = "Refresh";
             this.btn_Refresh.UseVisualStyleBackColor = false;
+            this.btn_Refresh.Click += new System.EventHandler(this.btn_Refresh_Click);
             // 
             // tabControl1
             // 
@@ -546,18 +559,6 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tab_Pag.TabIndex = 0;
             this.tab_Pag.Text = "Add Shop";
             this.tab_Pag.UseVisualStyleBackColor = true;
-            // 
-            // tb_city
-            // 
-            this.tb_city.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_city.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_city.Location = new System.Drawing.Point(289, 221);
-            this.tb_city.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_city.MaxLength = 120;
-            this.tb_city.Name = "tb_city";
-            this.tb_city.Size = new System.Drawing.Size(297, 36);
-            this.tb_city.TabIndex = 41;
-            this.tb_city.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // frm_Add_Shop
             // 

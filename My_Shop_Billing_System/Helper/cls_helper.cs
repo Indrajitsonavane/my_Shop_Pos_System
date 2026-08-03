@@ -1,6 +1,7 @@
 ﻿using My_Shop_Billing_System.Model;
 using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Data.SqlClient;
 using System.Drawing;
 using System.IO;
@@ -17,7 +18,9 @@ namespace My_Shop_Billing_System.Helper
     {
 
        public bool flag_barcode = true;
-        public static string barcode_text;
+        public static string barcode_text = null;
+
+        public static DataTable dt = null;
 
 
         public static void KeyPress_Only_Numric(object sender, KeyPressEventArgs e) // KEYPRESS 
@@ -39,9 +42,7 @@ namespace My_Shop_Billing_System.Helper
         public static int Auto_Incr(string Table_Name, string ColName, int Spt) // AUTOINCRIMENT
         {
             int Cnt = 0;
-            try
-            {
-
+      
                 Model.cls_connection.Con_Open();
                 SqlCommand Cmd = new SqlCommand();
 
@@ -68,11 +69,7 @@ namespace My_Shop_Billing_System.Helper
 
                 Model.cls_connection.Con_Close();
 
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message);
-            }
+        
 
             return Cnt;
         }
@@ -82,9 +79,7 @@ namespace My_Shop_Billing_System.Helper
         {
             int id = 0;
 
-            try
-            {
-
+          
                 Model.cls_connection.Con.Open();
 
                 SqlCommand Cmd = new SqlCommand();
@@ -98,12 +93,7 @@ namespace My_Shop_Billing_System.Helper
 
                 Model.cls_connection.Con_Close();
 
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message);
-            }
-
+       
             return id;
         }
 

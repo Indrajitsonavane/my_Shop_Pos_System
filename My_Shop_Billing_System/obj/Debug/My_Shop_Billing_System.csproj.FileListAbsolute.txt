@@ -128,3 +128,4 @@ D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Sh
 D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\zxing.presentation.dll
 D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\zxing.xml
 D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\bin\Debug\zxing.presentation.xml
+D:\PROJECT My Shop\My_Shop_Billing_SystemNEW_BACKUP\My_Shop_Billing_System\My_Shop_Billing_System\obj\Debug\My_Shop_Billing_System.Forms.Helper.frm_Search.resources
