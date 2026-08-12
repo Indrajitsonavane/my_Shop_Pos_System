@@ -30,7 +30,7 @@ namespace My_Shop_Billing_System.Forms.User
         private void InitializeComponent()
         {
             this.btn_Refresh = new System.Windows.Forms.Button();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.dgv_user = new System.Windows.Forms.DataGridView();
             this.gb_View_Supplier = new System.Windows.Forms.GroupBox();
             this.gb_Add_Add_Marchant_Details = new System.Windows.Forms.GroupBox();
             this.gb_Export = new System.Windows.Forms.GroupBox();
@@ -44,7 +44,7 @@ namespace My_Shop_Billing_System.Forms.User
             this.dtp_Merchant_Date = new System.Windows.Forms.DateTimePicker();
             this.lbl_Date = new System.Windows.Forms.Label();
             this.tabControl1 = new System.Windows.Forms.TabControl();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_user)).BeginInit();
             this.gb_View_Supplier.SuspendLayout();
             this.gb_Add_Add_Marchant_Details.SuspendLayout();
             this.gb_Export.SuspendLayout();
@@ -66,21 +66,22 @@ namespace My_Shop_Billing_System.Forms.User
             this.btn_Refresh.Text = "Refresh";
             this.btn_Refresh.UseVisualStyleBackColor = false;
             // 
-            // dataGridView1
+            // dgv_user
             // 
-            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridView1.Location = new System.Drawing.Point(3, 20);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(1369, 431);
-            this.dataGridView1.TabIndex = 0;
+            this.dgv_user.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgv_user.BackgroundColor = System.Drawing.Color.White;
+            this.dgv_user.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgv_user.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgv_user.Location = new System.Drawing.Point(3, 20);
+            this.dgv_user.Name = "dgv_user";
+            this.dgv_user.RowHeadersWidth = 51;
+            this.dgv_user.RowTemplate.Height = 24;
+            this.dgv_user.Size = new System.Drawing.Size(1369, 431);
+            this.dgv_user.TabIndex = 0;
             // 
             // gb_View_Supplier
             // 
-            this.gb_View_Supplier.Controls.Add(this.dataGridView1);
+            this.gb_View_Supplier.Controls.Add(this.dgv_user);
             this.gb_View_Supplier.Dock = System.Windows.Forms.DockStyle.Top;
             this.gb_View_Supplier.Location = new System.Drawing.Point(4, 21);
             this.gb_View_Supplier.Name = "gb_View_Supplier";
@@ -130,6 +131,7 @@ namespace My_Shop_Billing_System.Forms.User
             this.btn_Edit.TabIndex = 27;
             this.btn_Edit.Text = "Edit";
             this.btn_Edit.UseVisualStyleBackColor = false;
+            this.btn_Edit.Click += new System.EventHandler(this.btn_Edit_Click);
             // 
             // btn_Add
             // 
@@ -143,6 +145,7 @@ namespace My_Shop_Billing_System.Forms.User
             this.btn_Add.TabIndex = 26;
             this.btn_Add.Text = "New User";
             this.btn_Add.UseVisualStyleBackColor = false;
+            this.btn_Add.Click += new System.EventHandler(this.btn_Add_Click);
             // 
             // btn_Delete
             // 
@@ -253,7 +256,8 @@ namespace My_Shop_Billing_System.Forms.User
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add User";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.Load += new System.EventHandler(this.frm_View_User_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgv_user)).EndInit();
             this.gb_View_Supplier.ResumeLayout(false);
             this.gb_Add_Add_Marchant_Details.ResumeLayout(false);
             this.gb_Export.ResumeLayout(false);
@@ -268,7 +272,7 @@ namespace My_Shop_Billing_System.Forms.User
         #endregion
 
         private System.Windows.Forms.Button btn_Refresh;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgv_user;
         private System.Windows.Forms.GroupBox gb_View_Supplier;
         private System.Windows.Forms.GroupBox gb_Add_Add_Marchant_Details;
         private System.Windows.Forms.GroupBox gb_Export;

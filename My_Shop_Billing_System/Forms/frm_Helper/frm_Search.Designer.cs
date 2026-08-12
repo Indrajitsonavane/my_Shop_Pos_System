@@ -30,7 +30,6 @@
         {
             this.panel1 = new System.Windows.Forms.Panel();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.btn_Search = new System.Windows.Forms.Button();
             this.lbl_Item = new System.Windows.Forms.Label();
             this.tb_Product_Name = new System.Windows.Forms.TextBox();
             this.panel3 = new System.Windows.Forms.Panel();
@@ -50,7 +49,6 @@
             // 
             // panel2
             // 
-            this.panel2.Controls.Add(this.btn_Search);
             this.panel2.Controls.Add(this.lbl_Item);
             this.panel2.Controls.Add(this.tb_Product_Name);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
@@ -58,19 +56,6 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1400, 111);
             this.panel2.TabIndex = 1;
-            // 
-            // btn_Search
-            // 
-            this.btn_Search.BackColor = System.Drawing.SystemColors.MenuHighlight;
-            this.btn_Search.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Search.ForeColor = System.Drawing.Color.White;
-            this.btn_Search.Location = new System.Drawing.Point(659, 37);
-            this.btn_Search.Name = "btn_Search";
-            this.btn_Search.Size = new System.Drawing.Size(171, 50);
-            this.btn_Search.TabIndex = 38;
-            this.btn_Search.Text = "Search ";
-            this.btn_Search.UseVisualStyleBackColor = false;
-            this.btn_Search.Click += new System.EventHandler(this.btn_Search_Click);
             // 
             // lbl_Item
             // 
@@ -86,13 +71,13 @@
             // tb_Product_Name
             // 
             this.tb_Product_Name.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Product_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Product_Name.Location = new System.Drawing.Point(97, 44);
+            this.tb_Product_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 23F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Product_Name.Location = new System.Drawing.Point(97, 35);
             this.tb_Product_Name.Margin = new System.Windows.Forms.Padding(4);
             this.tb_Product_Name.MaxLength = 80;
             this.tb_Product_Name.Name = "tb_Product_Name";
-            this.tb_Product_Name.Size = new System.Drawing.Size(521, 36);
-            this.tb_Product_Name.TabIndex = 15;
+            this.tb_Product_Name.Size = new System.Drawing.Size(933, 51);
+            this.tb_Product_Name.TabIndex = 1;
             this.tb_Product_Name.TextChanged += new System.EventHandler(this.tb_Product_Name_TextChanged);
             // 
             // panel3
@@ -118,7 +103,7 @@
             this.dgv_Search.RowHeadersWidth = 51;
             this.dgv_Search.RowTemplate.Height = 24;
             this.dgv_Search.Size = new System.Drawing.Size(1400, 407);
-            this.dgv_Search.TabIndex = 0;
+            this.dgv_Search.TabIndex = 2;
             this.dgv_Search.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_Search_CellContentClick);
             // 
             // frm_Search
@@ -149,7 +134,6 @@
         private System.Windows.Forms.Panel panel3;
         private System.Windows.Forms.Label lbl_Item;
         private System.Windows.Forms.TextBox tb_Product_Name;
-        private System.Windows.Forms.Button btn_Search;
         private System.Windows.Forms.DataGridView dgv_Search;
     }
 }

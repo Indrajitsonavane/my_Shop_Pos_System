@@ -17,7 +17,6 @@ namespace My_Shop_Billing_System.Forms.Supplier
         {
             InitializeComponent();
 
-            tb_Supplier_ID.Text = Convert.ToString(My_Shop_Billing_System.Helper.cls_helper.Auto_Incr("Supplier_Details", "Supplier_ID", 1));
         }
 
 
@@ -72,11 +71,15 @@ namespace My_Shop_Billing_System.Forms.Supplier
                 MessageBox.Show("information" , "save successful" , MessageBoxButtons.YesNo , MessageBoxIcon.Information);
             }
 
+            this.OnLoad(EventArgs.Empty);
+
         }
 
         private void frm_Add_Supplier_Load(object sender, EventArgs e)
         {
             JsonHelper.Loaditems(cmb_Bink_Name , "json/banks.json");
+
+            tb_Supplier_ID.Text = Convert.ToString(My_Shop_Billing_System.Helper.cls_helper.Auto_Incr("Supplier_Details", "Supplier_ID", 1));
         }
 
         private void tb_Supplier_ID_TextChanged(object sender, EventArgs e)
@@ -103,6 +106,20 @@ namespace My_Shop_Billing_System.Forms.Supplier
         {
             My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Text(sender, e);
 
+        }
+
+        private void cb_Copy_as_No_CheckedChanged(object sender, EventArgs e)
+        {
+            if (cb_Copy_as_No.Checked)
+            {
+              tb_WhatsApp_No.Text =  tb_Supplier_Mobile_No.Text;
+                tb_WhatsApp_No.Enabled = false;
+            }
+        }
+
+        private void tb_IFSC_Code_KeyPress(object sender, KeyPressEventArgs e)
+        {
+        
         }
     }
 }

@@ -146,6 +146,8 @@ namespace My_Shop_Billing_System.Forms.Brcode
                 Model.cls_execute_function.Excuteint("insert into Barcode (Barcode_ID , Product_ID , Barcode_Text , Barcode_Image )  " +
                     "values ('"+tb_Barcode_ID.Text+"' , '"+P_ID+"' , '"+tb_Barcode_text.Text+"' , '"+ imgarray +"')");
             }
+
+            this.Hide();
         }
     }
 }

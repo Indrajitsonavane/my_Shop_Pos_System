@@ -32,6 +32,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tab_Pag = new System.Windows.Forms.TabPage();
             this.gb_Add_Add_Marchant_Details = new System.Windows.Forms.GroupBox();
+            this.cb_Copy_as_No = new System.Windows.Forms.CheckBox();
             this.gb_Export = new System.Windows.Forms.GroupBox();
             this.btn_View = new System.Windows.Forms.Button();
             this.btn_Export = new System.Windows.Forms.Button();
@@ -100,6 +101,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
             // gb_Add_Add_Marchant_Details
             // 
             this.gb_Add_Add_Marchant_Details.BackColor = System.Drawing.Color.White;
+            this.gb_Add_Add_Marchant_Details.Controls.Add(this.cb_Copy_as_No);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.gb_Export);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.gb_Account_Details);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.label2);
@@ -127,6 +129,17 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.gb_Add_Add_Marchant_Details.Size = new System.Drawing.Size(1566, 633);
             this.gb_Add_Add_Marchant_Details.TabIndex = 12;
             this.gb_Add_Add_Marchant_Details.TabStop = false;
+            // 
+            // cb_Copy_as_No
+            // 
+            this.cb_Copy_as_No.AutoSize = true;
+            this.cb_Copy_as_No.Location = new System.Drawing.Point(610, 183);
+            this.cb_Copy_as_No.Name = "cb_Copy_as_No";
+            this.cb_Copy_as_No.Size = new System.Drawing.Size(180, 22);
+            this.cb_Copy_as_No.TabIndex = 24;
+            this.cb_Copy_as_No.Text = "Copy as Whatsapp No";
+            this.cb_Copy_as_No.UseVisualStyleBackColor = true;
+            this.cb_Copy_as_No.CheckedChanged += new System.EventHandler(this.cb_Copy_as_No_CheckedChanged);
             // 
             // gb_Export
             // 
@@ -215,10 +228,11 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tb_IFSC_Code.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_IFSC_Code.Location = new System.Drawing.Point(633, 99);
             this.tb_IFSC_Code.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_IFSC_Code.MaxLength = 4;
+            this.tb_IFSC_Code.MaxLength = 20;
             this.tb_IFSC_Code.Name = "tb_IFSC_Code";
             this.tb_IFSC_Code.Size = new System.Drawing.Size(261, 30);
-            this.tb_IFSC_Code.TabIndex = 26;
+            this.tb_IFSC_Code.TabIndex = 11;
+            this.tb_IFSC_Code.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_IFSC_Code_KeyPress);
             // 
             // lbl_Branch
             // 
@@ -237,10 +251,10 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tb_Branch.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_Branch.Location = new System.Drawing.Point(633, 34);
             this.tb_Branch.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Branch.MaxLength = 4;
+            this.tb_Branch.MaxLength = 30;
             this.tb_Branch.Name = "tb_Branch";
             this.tb_Branch.Size = new System.Drawing.Size(261, 30);
-            this.tb_Branch.TabIndex = 24;
+            this.tb_Branch.TabIndex = 10;
             this.tb_Branch.TextChanged += new System.EventHandler(this.tb_Branch_TextChanged);
             this.tb_Branch.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Branch_KeyPress);
             // 
@@ -253,7 +267,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.cmb_Bink_Name.Location = new System.Drawing.Point(199, 160);
             this.cmb_Bink_Name.Name = "cmb_Bink_Name";
             this.cmb_Bink_Name.Size = new System.Drawing.Size(261, 33);
-            this.cmb_Bink_Name.TabIndex = 23;
+            this.cmb_Bink_Name.TabIndex = 9;
             // 
             // lbl_Bink_Name
             // 
@@ -283,10 +297,10 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tb_Account_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_Account_No.Location = new System.Drawing.Point(199, 96);
             this.tb_Account_No.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Account_No.MaxLength = 4;
+            this.tb_Account_No.MaxLength = 12;
             this.tb_Account_No.Name = "tb_Account_No";
             this.tb_Account_No.Size = new System.Drawing.Size(261, 30);
-            this.tb_Account_No.TabIndex = 5;
+            this.tb_Account_No.TabIndex = 8;
             this.tb_Account_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Supplier_Mobile_No_KeyPress);
             // 
             // lbl_Account_Name
@@ -306,10 +320,10 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tb_Account_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_Account_Name.Location = new System.Drawing.Point(199, 33);
             this.tb_Account_Name.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Account_Name.MaxLength = 4;
+            this.tb_Account_Name.MaxLength = 50;
             this.tb_Account_Name.Name = "tb_Account_Name";
             this.tb_Account_Name.Size = new System.Drawing.Size(261, 30);
-            this.tb_Account_Name.TabIndex = 3;
+            this.tb_Account_Name.TabIndex = 7;
             this.tb_Account_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Supplier_Name_KeyPress);
             // 
             // label2
@@ -343,7 +357,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tb_credit_Max_limit.MaxLength = 10;
             this.tb_credit_Max_limit.Name = "tb_credit_Max_limit";
             this.tb_credit_Max_limit.Size = new System.Drawing.Size(261, 34);
-            this.tb_credit_Max_limit.TabIndex = 20;
+            this.tb_credit_Max_limit.TabIndex = 6;
             this.tb_credit_Max_limit.Text = "0.0";
             this.tb_credit_Max_limit.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             this.tb_credit_Max_limit.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Supplier_Mobile_No_KeyPress);
@@ -379,7 +393,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tb_Opening_Balence.MaxLength = 10;
             this.tb_Opening_Balence.Name = "tb_Opening_Balence";
             this.tb_Opening_Balence.Size = new System.Drawing.Size(261, 34);
-            this.tb_Opening_Balence.TabIndex = 17;
+            this.tb_Opening_Balence.TabIndex = 4;
             this.tb_Opening_Balence.Text = "0.0";
             this.tb_Opening_Balence.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             this.tb_Opening_Balence.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Supplier_Mobile_No_KeyPress);
@@ -489,7 +503,7 @@ namespace My_Shop_Billing_System.Forms.Supplier
             this.tb_WhatsApp_No.MaxLength = 10;
             this.tb_WhatsApp_No.Name = "tb_WhatsApp_No";
             this.tb_WhatsApp_No.Size = new System.Drawing.Size(305, 34);
-            this.tb_WhatsApp_No.TabIndex = 3;
+            this.tb_WhatsApp_No.TabIndex = 5;
             this.tb_WhatsApp_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Supplier_Mobile_No_KeyPress);
             // 
             // tb_Supplier_Mobile_No
@@ -620,5 +634,6 @@ namespace My_Shop_Billing_System.Forms.Supplier
         private System.Windows.Forms.Button btn_View;
         private System.Windows.Forms.Button btn_Export;
         private System.Windows.Forms.Button btn_Import;
+        private System.Windows.Forms.CheckBox cb_Copy_as_No;
     }
 }

@@ -50,7 +50,7 @@ namespace My_Shop_Billing_System
             this.lbl_Header.ForeColor = System.Drawing.Color.White;
             this.lbl_Header.Location = new System.Drawing.Point(440, 9);
             this.lbl_Header.Name = "lbl_Header";
-            this.lbl_Header.Size = new System.Drawing.Size(246, 76);
+            this.lbl_Header.Size = new System.Drawing.Size(245, 76);
             this.lbl_Header.TabIndex = 0;
             this.lbl_Header.Text = "LOGIN";
             // 
@@ -86,6 +86,7 @@ namespace My_Shop_Billing_System
             this.cmb_User_Role.Name = "cmb_User_Role";
             this.cmb_User_Role.Size = new System.Drawing.Size(294, 37);
             this.cmb_User_Role.TabIndex = 16;
+            this.cmb_User_Role.SelectedIndexChanged += new System.EventHandler(this.cmb_User_Role_SelectedIndexChanged);
             // 
             // btn_Submit
             // 
@@ -164,11 +165,13 @@ namespace My_Shop_Billing_System
             this.Controls.Add(this.lbl_Username);
             this.Controls.Add(this.tb_Password);
             this.Controls.Add(this.panel1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "frm_Login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "LOGIN";
+            this.Load += new System.EventHandler(this.frm_Login_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

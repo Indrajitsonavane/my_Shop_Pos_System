@@ -37,14 +37,14 @@ namespace My_Shop_Billing_System.Forms.Product
 
         }
 
+        int cat_id = 0;
+        int sup_id = 0;
+        int bar_id = 0;
+
+
         private void btn_Submit_Click(object sender, EventArgs e)
         {
             int i = 0;
-
-            int cat_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select category_id from Category_Details where Category_Name = '" + cmb_Category.Text + "'");
-            int sup_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select supplier_id from Supplier_Details where Supplier_Name = '" + cmb_supplier_Name.Text + "'");
-            int bar_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select max(Barcode_ID) from Barcode");
-
 
             for (i = 0; i <= dgv_add_product.Rows.Count -1 ; i++)
             {
@@ -65,6 +65,8 @@ namespace My_Shop_Billing_System.Forms.Product
 
             }
 
+            MessageBox.Show("save", "save successful", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+            dgv_add_product.Rows.Clear();
         }
 
 
@@ -73,8 +75,13 @@ namespace My_Shop_Billing_System.Forms.Product
             int i = 0;
             bool flag = true, flag1 = true;
 
+       
             if (tb_Product_ID.Text != "" && cmb_Category.Text != "" && tb_Product_Name.Text != "" && tb_Purchase_Price.Text != "" && tb_Sales_Prise.Text != "" && tb_Opening_Stock.Text != "" && tb_Barcode.Text != "")
             {
+                cat_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select category_id from Category_Details where Category_Name = '" + cmb_Category.Text + "'");
+                sup_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select supplier_id from Supplier_Details where Supplier_Name = '" + cmb_supplier_Name.Text + "'");
+                bar_id = My_Shop_Billing_System.Helper.cls_helper.Find_id("select max(Barcode_ID) from Barcode");
+
                 for (i = 0; i <= dgv_add_product.Rows.Count - 1; i++)
                 {
                     if (tb_Product_Name.Text == Convert.ToString(dgv_add_product.Rows[i].Cells[1].Value))
@@ -87,6 +94,7 @@ namespace My_Shop_Billing_System.Forms.Product
                 if (flag1 != false)
                 {
                     dgv_add_product.Rows.Add(tb_Product_ID.Text, tb_Product_Name.Text, cmb_Category.Text, tb_Purchase_Price.Text, tb_Sales_Prise.Text, tb_Opening_Stock.Text, cmb_Unit.Text, tb_MRP.Text, tb_Barcode.Text);
+                
                 }
 
                 if (flag != false)
@@ -99,7 +107,10 @@ namespace My_Shop_Billing_System.Forms.Product
                 MessageBox.Show("chack!!!", "Fill All filds", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
             }
 
+
             cmb_Category.SelectedIndex = -1;
+            cmb_Unit.SelectedIndex = -1;
+            cmb_supplier_Name.SelectedIndex = -1;
             tb_Product_Name.Text = "";
             tb_Purchase_Price.Text = "";
             tb_Sales_Prise.Text = "";
@@ -131,15 +142,15 @@ namespace My_Shop_Billing_System.Forms.Product
             My_Shop_Billing_System.Helper.cls_helper.KeyPress_Only_Numric(sender, e);
         }
 
-        private void dgv_add_product_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-            if (dgv_add_product.Rows.Count > -1)
-            {
-                dgv_add_product.Rows.RemoveAt(e.RowIndex);
-                My_Shop_Billing_System.Helper.cls_helper.ResetControls(this);
-            }
+        //private void dgv_add_product_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        //{
+        //    if (dgv_add_product.Rows.Count > -1)
+        //    {
+        //        dgv_add_product.Rows.RemoveAt(e.RowIndex);
+        //        My_Shop_Billing_System.Helper.cls_helper.ResetControls(this);
+        //    }
 
-        }
+        //}
 
         private void btn_Add_KeyDown(object sender, KeyEventArgs e)
         {

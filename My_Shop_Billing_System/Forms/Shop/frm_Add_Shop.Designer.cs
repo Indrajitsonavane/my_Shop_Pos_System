@@ -37,21 +37,11 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.btn_brows = new System.Windows.Forms.Button();
             this.Pb_Shop_Logo = new System.Windows.Forms.PictureBox();
             this.gb_Add_Add_Marchant_Details = new System.Windows.Forms.GroupBox();
+            this.cb_Copy_as_No = new System.Windows.Forms.CheckBox();
             this.tb_city = new System.Windows.Forms.TextBox();
             this.lblb_FSSAI_No = new System.Windows.Forms.Label();
             this.tb_fssai_no = new System.Windows.Forms.TextBox();
             this.lbl_GSTIN = new System.Windows.Forms.Label();
-            this.gb_Account_Details = new System.Windows.Forms.GroupBox();
-            this.lbl_IFSC_Code = new System.Windows.Forms.Label();
-            this.tb_IFSC_Code = new System.Windows.Forms.TextBox();
-            this.lbl_Branch = new System.Windows.Forms.Label();
-            this.tb_Branch = new System.Windows.Forms.TextBox();
-            this.cmb_Bink_Name = new System.Windows.Forms.ComboBox();
-            this.lbl_Bink_Name = new System.Windows.Forms.Label();
-            this.lbl_Account_No = new System.Windows.Forms.Label();
-            this.tb_Account_No = new System.Windows.Forms.TextBox();
-            this.lbl_Account_Name = new System.Windows.Forms.Label();
-            this.tb_Account_Name = new System.Windows.Forms.TextBox();
             this.tb_GSTIN = new System.Windows.Forms.TextBox();
             this.lbl_Shop_ID = new System.Windows.Forms.Label();
             this.lbl_City = new System.Windows.Forms.Label();
@@ -64,6 +54,17 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Owner_Mobile_No = new System.Windows.Forms.TextBox();
             this.tb_Shop_Phone_No = new System.Windows.Forms.TextBox();
             this.tb_Owner_Name = new System.Windows.Forms.TextBox();
+            this.gb_Account_Details = new System.Windows.Forms.GroupBox();
+            this.lbl_IFSC_Code = new System.Windows.Forms.Label();
+            this.tb_IFSC_Code = new System.Windows.Forms.TextBox();
+            this.lbl_Branch = new System.Windows.Forms.Label();
+            this.tb_Branch = new System.Windows.Forms.TextBox();
+            this.cmb_Bink_Name = new System.Windows.Forms.ComboBox();
+            this.lbl_Bink_Name = new System.Windows.Forms.Label();
+            this.lbl_Account_No = new System.Windows.Forms.Label();
+            this.tb_Account_No = new System.Windows.Forms.TextBox();
+            this.lbl_Account_Name = new System.Windows.Forms.Label();
+            this.tb_Account_Name = new System.Windows.Forms.TextBox();
             this.btn_Submit = new System.Windows.Forms.Button();
             this.btn_Refresh = new System.Windows.Forms.Button();
             this.tabControl1 = new System.Windows.Forms.TabControl();
@@ -164,11 +165,11 @@ namespace My_Shop_Billing_System.Forms.Shop
             // gb_Add_Add_Marchant_Details
             // 
             this.gb_Add_Add_Marchant_Details.BackColor = System.Drawing.Color.White;
+            this.gb_Add_Add_Marchant_Details.Controls.Add(this.cb_Copy_as_No);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_city);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lblb_FSSAI_No);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_fssai_no);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lbl_GSTIN);
-            this.gb_Add_Add_Marchant_Details.Controls.Add(this.gb_Account_Details);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_GSTIN);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lbl_Shop_ID);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.lbl_City);
@@ -181,6 +182,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_Owner_Mobile_No);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_Shop_Phone_No);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.tb_Owner_Name);
+            this.gb_Add_Add_Marchant_Details.Controls.Add(this.gb_Account_Details);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.gb_Export);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.btn_Submit);
             this.gb_Add_Add_Marchant_Details.Controls.Add(this.btn_Refresh);
@@ -194,51 +196,193 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.gb_Add_Add_Marchant_Details.TabIndex = 12;
             this.gb_Add_Add_Marchant_Details.TabStop = false;
             // 
+            // cb_Copy_as_No
+            // 
+            this.cb_Copy_as_No.AutoSize = true;
+            this.cb_Copy_as_No.Location = new System.Drawing.Point(1145, 53);
+            this.cb_Copy_as_No.Name = "cb_Copy_as_No";
+            this.cb_Copy_as_No.Size = new System.Drawing.Size(180, 22);
+            this.cb_Copy_as_No.TabIndex = 58;
+            this.cb_Copy_as_No.Text = "Copy as Whatsapp No";
+            this.cb_Copy_as_No.UseVisualStyleBackColor = true;
+            this.cb_Copy_as_No.CheckedChanged += new System.EventHandler(this.cb_Copy_as_No_CheckedChanged);
+            // 
             // tb_city
             // 
             this.tb_city.BackColor = System.Drawing.SystemColors.Info;
             this.tb_city.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_city.Location = new System.Drawing.Point(289, 221);
+            this.tb_city.Location = new System.Drawing.Point(261, 225);
             this.tb_city.Margin = new System.Windows.Forms.Padding(4);
             this.tb_city.MaxLength = 120;
             this.tb_city.Name = "tb_city";
             this.tb_city.Size = new System.Drawing.Size(297, 36);
-            this.tb_city.TabIndex = 41;
-            this.tb_city.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
+            this.tb_city.TabIndex = 4;
             // 
             // lblb_FSSAI_No
             // 
             this.lblb_FSSAI_No.AutoSize = true;
             this.lblb_FSSAI_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblb_FSSAI_No.Location = new System.Drawing.Point(624, 217);
+            this.lblb_FSSAI_No.Location = new System.Drawing.Point(596, 221);
             this.lblb_FSSAI_No.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblb_FSSAI_No.Name = "lblb_FSSAI_No";
             this.lblb_FSSAI_No.Size = new System.Drawing.Size(131, 29);
-            this.lblb_FSSAI_No.TabIndex = 39;
+            this.lblb_FSSAI_No.TabIndex = 55;
             this.lblb_FSSAI_No.Text = "FSSAI No:";
             // 
             // tb_fssai_no
             // 
             this.tb_fssai_no.BackColor = System.Drawing.SystemColors.Info;
             this.tb_fssai_no.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_fssai_no.Location = new System.Drawing.Point(869, 216);
+            this.tb_fssai_no.Location = new System.Drawing.Point(841, 220);
             this.tb_fssai_no.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_fssai_no.MaxLength = 10;
+            this.tb_fssai_no.MaxLength = 15;
             this.tb_fssai_no.Name = "tb_fssai_no";
             this.tb_fssai_no.Size = new System.Drawing.Size(297, 34);
-            this.tb_fssai_no.TabIndex = 40;
-            this.tb_fssai_no.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
+            this.tb_fssai_no.TabIndex = 8;
             // 
             // lbl_GSTIN
             // 
             this.lbl_GSTIN.AutoSize = true;
             this.lbl_GSTIN.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_GSTIN.Location = new System.Drawing.Point(624, 159);
+            this.lbl_GSTIN.Location = new System.Drawing.Point(596, 163);
             this.lbl_GSTIN.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbl_GSTIN.Name = "lbl_GSTIN";
             this.lbl_GSTIN.Size = new System.Drawing.Size(102, 29);
-            this.lbl_GSTIN.TabIndex = 30;
+            this.lbl_GSTIN.TabIndex = 48;
             this.lbl_GSTIN.Text = "GSTIN :";
+            // 
+            // tb_GSTIN
+            // 
+            this.tb_GSTIN.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_GSTIN.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_GSTIN.Location = new System.Drawing.Point(841, 162);
+            this.tb_GSTIN.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_GSTIN.MaxLength = 15;
+            this.tb_GSTIN.Name = "tb_GSTIN";
+            this.tb_GSTIN.Size = new System.Drawing.Size(297, 34);
+            this.tb_GSTIN.TabIndex = 7;
+            // 
+            // lbl_Shop_ID
+            // 
+            this.lbl_Shop_ID.AutoSize = true;
+            this.lbl_Shop_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Shop_ID.Location = new System.Drawing.Point(21, 49);
+            this.lbl_Shop_ID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_Shop_ID.Name = "lbl_Shop_ID";
+            this.lbl_Shop_ID.Size = new System.Drawing.Size(117, 29);
+            this.lbl_Shop_ID.TabIndex = 54;
+            this.lbl_Shop_ID.Text = "Shop ID :";
+            // 
+            // lbl_City
+            // 
+            this.lbl_City.AutoSize = true;
+            this.lbl_City.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_City.Location = new System.Drawing.Point(21, 225);
+            this.lbl_City.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_City.Name = "lbl_City";
+            this.lbl_City.Size = new System.Drawing.Size(71, 29);
+            this.lbl_City.TabIndex = 45;
+            this.lbl_City.Text = "City :";
+            // 
+            // tb_Shop_ID
+            // 
+            this.tb_Shop_ID.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Shop_ID.Enabled = false;
+            this.tb_Shop_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Shop_ID.Location = new System.Drawing.Point(261, 49);
+            this.tb_Shop_ID.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Shop_ID.MaxLength = 5;
+            this.tb_Shop_ID.Name = "tb_Shop_ID";
+            this.tb_Shop_ID.Size = new System.Drawing.Size(297, 36);
+            this.tb_Shop_ID.TabIndex = 1;
+            // 
+            // lbl_Shop_Name
+            // 
+            this.lbl_Shop_Name.AutoSize = true;
+            this.lbl_Shop_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Shop_Name.Location = new System.Drawing.Point(21, 114);
+            this.lbl_Shop_Name.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_Shop_Name.Name = "lbl_Shop_Name";
+            this.lbl_Shop_Name.Size = new System.Drawing.Size(161, 29);
+            this.lbl_Shop_Name.TabIndex = 43;
+            this.lbl_Shop_Name.Text = "Shop Name :";
+            // 
+            // lbl_Owner_Mob_No
+            // 
+            this.lbl_Owner_Mob_No.AutoSize = true;
+            this.lbl_Owner_Mob_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Owner_Mob_No.Location = new System.Drawing.Point(600, 106);
+            this.lbl_Owner_Mob_No.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_Owner_Mob_No.Name = "lbl_Owner_Mob_No";
+            this.lbl_Owner_Mob_No.Size = new System.Drawing.Size(221, 29);
+            this.lbl_Owner_Mob_No.TabIndex = 44;
+            this.lbl_Owner_Mob_No.Text = "Owner Mobile No :";
+            // 
+            // lbl_Shop_Phone_No
+            // 
+            this.lbl_Shop_Phone_No.AutoSize = true;
+            this.lbl_Shop_Phone_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Shop_Phone_No.Location = new System.Drawing.Point(601, 53);
+            this.lbl_Shop_Phone_No.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_Shop_Phone_No.Name = "lbl_Shop_Phone_No";
+            this.lbl_Shop_Phone_No.Size = new System.Drawing.Size(205, 29);
+            this.lbl_Shop_Phone_No.TabIndex = 46;
+            this.lbl_Shop_Phone_No.Text = "Shop Phone No :";
+            // 
+            // lbl_Owner_Name
+            // 
+            this.lbl_Owner_Name.AutoSize = true;
+            this.lbl_Owner_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Owner_Name.Location = new System.Drawing.Point(21, 167);
+            this.lbl_Owner_Name.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_Owner_Name.Name = "lbl_Owner_Name";
+            this.lbl_Owner_Name.Size = new System.Drawing.Size(175, 29);
+            this.lbl_Owner_Name.TabIndex = 47;
+            this.lbl_Owner_Name.Text = "Owner Name :";
+            // 
+            // tb_Shop_Name
+            // 
+            this.tb_Shop_Name.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Shop_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Shop_Name.Location = new System.Drawing.Point(261, 108);
+            this.tb_Shop_Name.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Shop_Name.MaxLength = 120;
+            this.tb_Shop_Name.Name = "tb_Shop_Name";
+            this.tb_Shop_Name.Size = new System.Drawing.Size(297, 36);
+            this.tb_Shop_Name.TabIndex = 2;
+            // 
+            // tb_Owner_Mobile_No
+            // 
+            this.tb_Owner_Mobile_No.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Owner_Mobile_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Owner_Mobile_No.Location = new System.Drawing.Point(841, 103);
+            this.tb_Owner_Mobile_No.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Owner_Mobile_No.MaxLength = 10;
+            this.tb_Owner_Mobile_No.Name = "tb_Owner_Mobile_No";
+            this.tb_Owner_Mobile_No.Size = new System.Drawing.Size(297, 36);
+            this.tb_Owner_Mobile_No.TabIndex = 6;
+            // 
+            // tb_Shop_Phone_No
+            // 
+            this.tb_Shop_Phone_No.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Shop_Phone_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Shop_Phone_No.Location = new System.Drawing.Point(841, 50);
+            this.tb_Shop_Phone_No.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Shop_Phone_No.MaxLength = 10;
+            this.tb_Shop_Phone_No.Name = "tb_Shop_Phone_No";
+            this.tb_Shop_Phone_No.Size = new System.Drawing.Size(297, 36);
+            this.tb_Shop_Phone_No.TabIndex = 5;
+            // 
+            // tb_Owner_Name
+            // 
+            this.tb_Owner_Name.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Owner_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Owner_Name.Location = new System.Drawing.Point(261, 162);
+            this.tb_Owner_Name.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Owner_Name.MaxLength = 120;
+            this.tb_Owner_Name.Name = "tb_Owner_Name";
+            this.tb_Owner_Name.Size = new System.Drawing.Size(297, 36);
+            this.tb_Owner_Name.TabIndex = 3;
             // 
             // gb_Account_Details
             // 
@@ -276,10 +420,10 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_IFSC_Code.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_IFSC_Code.Location = new System.Drawing.Point(633, 89);
             this.tb_IFSC_Code.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_IFSC_Code.MaxLength = 4;
+            this.tb_IFSC_Code.MaxLength = 50;
             this.tb_IFSC_Code.Name = "tb_IFSC_Code";
             this.tb_IFSC_Code.Size = new System.Drawing.Size(261, 30);
-            this.tb_IFSC_Code.TabIndex = 26;
+            this.tb_IFSC_Code.TabIndex = 13;
             // 
             // lbl_Branch
             // 
@@ -298,10 +442,10 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Branch.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_Branch.Location = new System.Drawing.Point(633, 34);
             this.tb_Branch.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Branch.MaxLength = 4;
+            this.tb_Branch.MaxLength = 50;
             this.tb_Branch.Name = "tb_Branch";
             this.tb_Branch.Size = new System.Drawing.Size(261, 30);
-            this.tb_Branch.TabIndex = 24;
+            this.tb_Branch.TabIndex = 12;
             this.tb_Branch.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
             // 
             // cmb_Bink_Name
@@ -313,7 +457,7 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.cmb_Bink_Name.Location = new System.Drawing.Point(199, 160);
             this.cmb_Bink_Name.Name = "cmb_Bink_Name";
             this.cmb_Bink_Name.Size = new System.Drawing.Size(261, 33);
-            this.cmb_Bink_Name.TabIndex = 23;
+            this.cmb_Bink_Name.TabIndex = 11;
             // 
             // lbl_Bink_Name
             // 
@@ -343,10 +487,10 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Account_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_Account_No.Location = new System.Drawing.Point(199, 92);
             this.tb_Account_No.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Account_No.MaxLength = 4;
+            this.tb_Account_No.MaxLength = 12;
             this.tb_Account_No.Name = "tb_Account_No";
             this.tb_Account_No.Size = new System.Drawing.Size(261, 30);
-            this.tb_Account_No.TabIndex = 5;
+            this.tb_Account_No.TabIndex = 10;
             this.tb_Account_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
             // 
             // lbl_Account_Name
@@ -366,149 +510,11 @@ namespace My_Shop_Billing_System.Forms.Shop
             this.tb_Account_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tb_Account_Name.Location = new System.Drawing.Point(199, 33);
             this.tb_Account_Name.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Account_Name.MaxLength = 4;
+            this.tb_Account_Name.MaxLength = 50;
             this.tb_Account_Name.Name = "tb_Account_Name";
             this.tb_Account_Name.Size = new System.Drawing.Size(261, 30);
-            this.tb_Account_Name.TabIndex = 3;
+            this.tb_Account_Name.TabIndex = 9;
             this.tb_Account_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
-            // 
-            // tb_GSTIN
-            // 
-            this.tb_GSTIN.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_GSTIN.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_GSTIN.Location = new System.Drawing.Point(869, 158);
-            this.tb_GSTIN.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_GSTIN.MaxLength = 10;
-            this.tb_GSTIN.Name = "tb_GSTIN";
-            this.tb_GSTIN.Size = new System.Drawing.Size(297, 34);
-            this.tb_GSTIN.TabIndex = 31;
-            this.tb_GSTIN.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
-            // 
-            // lbl_Shop_ID
-            // 
-            this.lbl_Shop_ID.AutoSize = true;
-            this.lbl_Shop_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Shop_ID.Location = new System.Drawing.Point(49, 45);
-            this.lbl_Shop_ID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Shop_ID.Name = "lbl_Shop_ID";
-            this.lbl_Shop_ID.Size = new System.Drawing.Size(117, 29);
-            this.lbl_Shop_ID.TabIndex = 37;
-            this.lbl_Shop_ID.Text = "Shop ID :";
-            // 
-            // lbl_City
-            // 
-            this.lbl_City.AutoSize = true;
-            this.lbl_City.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_City.Location = new System.Drawing.Point(49, 221);
-            this.lbl_City.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_City.Name = "lbl_City";
-            this.lbl_City.Size = new System.Drawing.Size(71, 29);
-            this.lbl_City.TabIndex = 28;
-            this.lbl_City.Text = "City :";
-            // 
-            // tb_Shop_ID
-            // 
-            this.tb_Shop_ID.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Shop_ID.Enabled = false;
-            this.tb_Shop_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Shop_ID.Location = new System.Drawing.Point(289, 45);
-            this.tb_Shop_ID.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Shop_ID.MaxLength = 5;
-            this.tb_Shop_ID.Name = "tb_Shop_ID";
-            this.tb_Shop_ID.Size = new System.Drawing.Size(297, 36);
-            this.tb_Shop_ID.TabIndex = 24;
-            // 
-            // lbl_Shop_Name
-            // 
-            this.lbl_Shop_Name.AutoSize = true;
-            this.lbl_Shop_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Shop_Name.Location = new System.Drawing.Point(49, 110);
-            this.lbl_Shop_Name.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Shop_Name.Name = "lbl_Shop_Name";
-            this.lbl_Shop_Name.Size = new System.Drawing.Size(161, 29);
-            this.lbl_Shop_Name.TabIndex = 26;
-            this.lbl_Shop_Name.Text = "Shop Name :";
-            // 
-            // lbl_Owner_Mob_No
-            // 
-            this.lbl_Owner_Mob_No.AutoSize = true;
-            this.lbl_Owner_Mob_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Owner_Mob_No.Location = new System.Drawing.Point(628, 102);
-            this.lbl_Owner_Mob_No.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Owner_Mob_No.Name = "lbl_Owner_Mob_No";
-            this.lbl_Owner_Mob_No.Size = new System.Drawing.Size(221, 29);
-            this.lbl_Owner_Mob_No.TabIndex = 27;
-            this.lbl_Owner_Mob_No.Text = "Owner Mobile No :";
-            // 
-            // lbl_Shop_Phone_No
-            // 
-            this.lbl_Shop_Phone_No.AutoSize = true;
-            this.lbl_Shop_Phone_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Shop_Phone_No.Location = new System.Drawing.Point(629, 49);
-            this.lbl_Shop_Phone_No.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Shop_Phone_No.Name = "lbl_Shop_Phone_No";
-            this.lbl_Shop_Phone_No.Size = new System.Drawing.Size(205, 29);
-            this.lbl_Shop_Phone_No.TabIndex = 28;
-            this.lbl_Shop_Phone_No.Text = "Shop Phone No :";
-            // 
-            // lbl_Owner_Name
-            // 
-            this.lbl_Owner_Name.AutoSize = true;
-            this.lbl_Owner_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Owner_Name.Location = new System.Drawing.Point(49, 163);
-            this.lbl_Owner_Name.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Owner_Name.Name = "lbl_Owner_Name";
-            this.lbl_Owner_Name.Size = new System.Drawing.Size(175, 29);
-            this.lbl_Owner_Name.TabIndex = 29;
-            this.lbl_Owner_Name.Text = "Owner Name :";
-            // 
-            // tb_Shop_Name
-            // 
-            this.tb_Shop_Name.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Shop_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Shop_Name.Location = new System.Drawing.Point(289, 104);
-            this.tb_Shop_Name.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Shop_Name.MaxLength = 120;
-            this.tb_Shop_Name.Name = "tb_Shop_Name";
-            this.tb_Shop_Name.Size = new System.Drawing.Size(297, 36);
-            this.tb_Shop_Name.TabIndex = 31;
-            this.tb_Shop_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
-            // 
-            // tb_Owner_Mobile_No
-            // 
-            this.tb_Owner_Mobile_No.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Owner_Mobile_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Owner_Mobile_No.Location = new System.Drawing.Point(869, 99);
-            this.tb_Owner_Mobile_No.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Owner_Mobile_No.MaxLength = 10;
-            this.tb_Owner_Mobile_No.Name = "tb_Owner_Mobile_No";
-            this.tb_Owner_Mobile_No.Size = new System.Drawing.Size(297, 36);
-            this.tb_Owner_Mobile_No.TabIndex = 34;
-            this.tb_Owner_Mobile_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
-            // 
-            // tb_Shop_Phone_No
-            // 
-            this.tb_Shop_Phone_No.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Shop_Phone_No.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Shop_Phone_No.Location = new System.Drawing.Point(869, 46);
-            this.tb_Shop_Phone_No.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Shop_Phone_No.MaxLength = 10;
-            this.tb_Shop_Phone_No.Name = "tb_Shop_Phone_No";
-            this.tb_Shop_Phone_No.Size = new System.Drawing.Size(297, 36);
-            this.tb_Shop_Phone_No.TabIndex = 33;
-            this.tb_Shop_Phone_No.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frm_Add_Shop_KeyPress);
-            // 
-            // tb_Owner_Name
-            // 
-            this.tb_Owner_Name.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Owner_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Owner_Name.Location = new System.Drawing.Point(289, 158);
-            this.tb_Owner_Name.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Owner_Name.MaxLength = 120;
-            this.tb_Owner_Name.Name = "tb_Owner_Name";
-            this.tb_Owner_Name.Size = new System.Drawing.Size(297, 36);
-            this.tb_Owner_Name.TabIndex = 32;
-            this.tb_Owner_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Shop_Name_KeyPress);
             // 
             // btn_Submit
             // 
@@ -601,16 +607,6 @@ namespace My_Shop_Billing_System.Forms.Shop
         private System.Windows.Forms.Button btn_Refresh;
         private System.Windows.Forms.TabControl tabControl1;
         private System.Windows.Forms.TabPage tab_Pag;
-        private System.Windows.Forms.Label lbl_Shop_ID;
-        private System.Windows.Forms.TextBox tb_Shop_ID;
-        private System.Windows.Forms.Label lbl_Shop_Name;
-        private System.Windows.Forms.Label lbl_Owner_Mob_No;
-        private System.Windows.Forms.Label lbl_Shop_Phone_No;
-        private System.Windows.Forms.Label lbl_Owner_Name;
-        private System.Windows.Forms.TextBox tb_Shop_Name;
-        private System.Windows.Forms.TextBox tb_Owner_Mobile_No;
-        private System.Windows.Forms.TextBox tb_Shop_Phone_No;
-        private System.Windows.Forms.TextBox tb_Owner_Name;
         private System.Windows.Forms.GroupBox gb_Account_Details;
         private System.Windows.Forms.Label lbl_IFSC_Code;
         private System.Windows.Forms.TextBox tb_IFSC_Code;
@@ -622,13 +618,24 @@ namespace My_Shop_Billing_System.Forms.Shop
         private System.Windows.Forms.TextBox tb_Account_No;
         private System.Windows.Forms.Label lbl_Account_Name;
         private System.Windows.Forms.TextBox tb_Account_Name;
-        private System.Windows.Forms.Label lbl_GSTIN;
-        private System.Windows.Forms.TextBox tb_GSTIN;
-        private System.Windows.Forms.Label lbl_City;
         private System.Windows.Forms.PictureBox Pb_Shop_Logo;
-        private System.Windows.Forms.Label lblb_FSSAI_No;
-        private System.Windows.Forms.TextBox tb_fssai_no;
         private System.Windows.Forms.Button btn_brows;
         private System.Windows.Forms.TextBox tb_city;
+        private System.Windows.Forms.Label lblb_FSSAI_No;
+        private System.Windows.Forms.TextBox tb_fssai_no;
+        private System.Windows.Forms.Label lbl_GSTIN;
+        private System.Windows.Forms.TextBox tb_GSTIN;
+        private System.Windows.Forms.Label lbl_Shop_ID;
+        private System.Windows.Forms.Label lbl_City;
+        private System.Windows.Forms.TextBox tb_Shop_ID;
+        private System.Windows.Forms.Label lbl_Shop_Name;
+        private System.Windows.Forms.Label lbl_Owner_Mob_No;
+        private System.Windows.Forms.Label lbl_Shop_Phone_No;
+        private System.Windows.Forms.Label lbl_Owner_Name;
+        private System.Windows.Forms.TextBox tb_Shop_Name;
+        private System.Windows.Forms.TextBox tb_Owner_Mobile_No;
+        private System.Windows.Forms.TextBox tb_Shop_Phone_No;
+        private System.Windows.Forms.TextBox tb_Owner_Name;
+        private System.Windows.Forms.CheckBox cb_Copy_as_No;
     }
 }

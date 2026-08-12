@@ -39,7 +39,6 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.tb_Barcode_ID = new System.Windows.Forms.TextBox();
             this.pb_Barcode_Image = new System.Windows.Forms.PictureBox();
             this.btn_save = new System.Windows.Forms.Button();
-            this.btn_Close = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pb_Barcode_Image)).BeginInit();
             this.SuspendLayout();
             // 
@@ -165,26 +164,11 @@ namespace My_Shop_Billing_System.Forms.Brcode
             this.btn_save.UseVisualStyleBackColor = false;
             this.btn_save.Click += new System.EventHandler(this.btn_save_Click);
             // 
-            // btn_Close
-            // 
-            this.btn_Close.BackColor = System.Drawing.SystemColors.MenuHighlight;
-            this.btn_Close.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn_Close.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Close.ForeColor = System.Drawing.Color.White;
-            this.btn_Close.Location = new System.Drawing.Point(693, 259);
-            this.btn_Close.Name = "btn_Close";
-            this.btn_Close.Size = new System.Drawing.Size(149, 54);
-            this.btn_Close.TabIndex = 58;
-            this.btn_Close.Text = "Close";
-            this.btn_Close.UseVisualStyleBackColor = false;
-            this.btn_Close.Click += new System.EventHandler(this.btn_Close_Click);
-            // 
             // frm_Barcode_Genration
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1043, 370);
-            this.Controls.Add(this.btn_Close);
             this.Controls.Add(this.btn_save);
             this.Controls.Add(this.btn_Download_);
             this.Controls.Add(this.btn_Refresh);
@@ -219,6 +203,5 @@ namespace My_Shop_Billing_System.Forms.Brcode
         private System.Windows.Forms.TextBox tb_Barcode_ID;
         private System.Windows.Forms.PictureBox pb_Barcode_Image;
         private System.Windows.Forms.Button btn_save;
-        private System.Windows.Forms.Button btn_Close;
     }
 }

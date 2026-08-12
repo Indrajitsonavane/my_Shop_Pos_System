@@ -16,5 +16,11 @@ namespace My_Shop_Billing_System.Forms.User
         {
             InitializeComponent();
         }
+
+        private void btn_Submit_Click(object sender, EventArgs e)
+        {
+            My_Shop_Billing_System.Helper.cls_helper.flag_L = false;
+            this.Hide();
+        }
     }
 }

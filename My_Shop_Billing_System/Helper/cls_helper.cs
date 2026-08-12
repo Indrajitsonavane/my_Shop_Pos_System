@@ -16,11 +16,21 @@ namespace My_Shop_Billing_System.Helper
 {
     internal class  cls_helper
     {
+        public static bool flag_L = false;
 
-       public bool flag_barcode = true;
+        public bool flag_barcode = true;
+
         public static string barcode_text = null;
 
         public static DataTable dt = null;
+
+        public static int shop_id = 0;
+
+        public static int User_Role = 0;
+
+        public static string Username = "";
+
+
 
 
         public static void KeyPress_Only_Numric(object sender, KeyPressEventArgs e) // KEYPRESS 
@@ -88,8 +98,12 @@ namespace My_Shop_Billing_System.Helper
 
                 Cmd.CommandText = quary;
 
-                id = Convert.ToInt32(Cmd.ExecuteScalar());
+            object result = Cmd.ExecuteScalar();
 
+                if (result != null && result != DBNull.Value)
+                {
+                    id = Convert.ToInt32(result);
+                }
 
                 Model.cls_connection.Con_Close();
 

@@ -48,6 +48,7 @@ namespace My_Shop_Billing_System.Forms.Product
             this.mrp = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.bercode = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.gb_Add_Produt = new System.Windows.Forms.GroupBox();
+            this.cmb_Category = new System.Windows.Forms.ComboBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btn_Add = new System.Windows.Forms.Button();
             this.btn_Genrate_Barcode = new System.Windows.Forms.Button();
@@ -70,7 +71,6 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_Sales_Prise = new System.Windows.Forms.TextBox();
             this.lbl_Product_Name = new System.Windows.Forms.Label();
             this.tb_Product_Name = new System.Windows.Forms.TextBox();
-            this.cmb_Category = new System.Windows.Forms.ComboBox();
             this.lbl_Product_ID = new System.Windows.Forms.Label();
             this.lbl_Category = new System.Windows.Forms.Label();
             this.tb_Product_ID = new System.Windows.Forms.TextBox();
@@ -198,7 +198,6 @@ namespace My_Shop_Billing_System.Forms.Product
             this.dgv_add_product.RowTemplate.Height = 24;
             this.dgv_add_product.Size = new System.Drawing.Size(1552, 284);
             this.dgv_add_product.TabIndex = 0;
-            this.dgv_add_product.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_add_product_CellContentClick);
             // 
             // id
             // 
@@ -256,6 +255,7 @@ namespace My_Shop_Billing_System.Forms.Product
             // 
             // gb_Add_Produt
             // 
+            this.gb_Add_Produt.Controls.Add(this.cmb_Category);
             this.gb_Add_Produt.Controls.Add(this.groupBox1);
             this.gb_Add_Produt.Controls.Add(this.cmb_supplier_Name);
             this.gb_Add_Produt.Controls.Add(this.label3);
@@ -276,7 +276,6 @@ namespace My_Shop_Billing_System.Forms.Product
             this.gb_Add_Produt.Controls.Add(this.tb_Sales_Prise);
             this.gb_Add_Produt.Controls.Add(this.lbl_Product_Name);
             this.gb_Add_Produt.Controls.Add(this.tb_Product_Name);
-            this.gb_Add_Produt.Controls.Add(this.cmb_Category);
             this.gb_Add_Produt.Controls.Add(this.lbl_Product_ID);
             this.gb_Add_Produt.Controls.Add(this.lbl_Category);
             this.gb_Add_Produt.Controls.Add(this.tb_Product_ID);
@@ -288,6 +287,19 @@ namespace My_Shop_Billing_System.Forms.Product
             this.gb_Add_Produt.TabStop = false;
             this.gb_Add_Produt.Tag = "";
             this.gb_Add_Produt.Text = "Add Produt";
+            // 
+            // cmb_Category
+            // 
+            this.cmb_Category.AutoCompleteCustomSource.AddRange(new string[] {
+            "temp"});
+            this.cmb_Category.BackColor = System.Drawing.SystemColors.Info;
+            this.cmb_Category.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmb_Category.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmb_Category.FormattingEnabled = true;
+            this.cmb_Category.Location = new System.Drawing.Point(182, 86);
+            this.cmb_Category.Name = "cmb_Category";
+            this.cmb_Category.Size = new System.Drawing.Size(259, 37);
+            this.cmb_Category.TabIndex = 49;
             // 
             // groupBox1
             // 
@@ -550,19 +562,6 @@ namespace My_Shop_Billing_System.Forms.Product
             this.tb_Product_Name.TabIndex = 13;
             this.tb_Product_Name.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Product_Name_KeyPress);
             // 
-            // cmb_Category
-            // 
-            this.cmb_Category.AutoCompleteCustomSource.AddRange(new string[] {
-            "temp"});
-            this.cmb_Category.BackColor = System.Drawing.SystemColors.Info;
-            this.cmb_Category.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmb_Category.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmb_Category.FormattingEnabled = true;
-            this.cmb_Category.Location = new System.Drawing.Point(217, 82);
-            this.cmb_Category.Name = "cmb_Category";
-            this.cmb_Category.Size = new System.Drawing.Size(230, 37);
-            this.cmb_Category.TabIndex = 8;
-            // 
             // lbl_Product_ID
             // 
             this.lbl_Product_ID.AutoSize = true;
@@ -696,7 +695,6 @@ namespace My_Shop_Billing_System.Forms.Product
         private System.Windows.Forms.DateTimePicker dtp_Product_Date;
         private System.Windows.Forms.Label lbl_Date;
         private System.Windows.Forms.TabControl tabControl1;
-        private System.Windows.Forms.ComboBox cmb_Category;
         private System.Windows.Forms.Label lbl_Product_ID;
         private System.Windows.Forms.Label lbl_Category;
         private System.Windows.Forms.TextBox tb_Product_ID;
@@ -733,5 +731,6 @@ namespace My_Shop_Billing_System.Forms.Product
         private System.Windows.Forms.DataGridViewTextBoxColumn unit;
         private System.Windows.Forms.DataGridViewTextBoxColumn mrp;
         private System.Windows.Forms.DataGridViewTextBoxColumn bercode;
+        private System.Windows.Forms.ComboBox cmb_Category;
     }
 }

@@ -15,6 +15,7 @@ namespace My_Shop_Billing_System.Helper
         public static int sale_price { get; set; }
         public static int mrp { get; set; }
         public static int current_stock { get; set; }
+        public static int barcode_text { get; set; }
 
     }
 }

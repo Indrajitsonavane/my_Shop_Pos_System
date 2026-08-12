@@ -36,32 +36,29 @@ namespace My_Shop_Billing_System.Forms.POS
             this.lbl_Tot_items = new System.Windows.Forms.Label();
             this.tb_Tot_items = new System.Windows.Forms.TextBox();
             this.tb_Final_Bill = new System.Windows.Forms.TextBox();
-            this.tb_Discount = new System.Windows.Forms.TextBox();
-            this.tb_Total_Bill = new System.Windows.Forms.TextBox();
-            this.lbl_Tot_Bill = new System.Windows.Forms.Label();
-            this.lbl_Percentage = new System.Windows.Forms.Label();
-            this.lbl_Discount = new System.Windows.Forms.Label();
             this.lbl_Bill = new System.Windows.Forms.Label();
             this.btn_Submit = new System.Windows.Forms.Button();
             this.gb_gread = new System.Windows.Forms.GroupBox();
             this.dgv_bill = new System.Windows.Forms.DataGridView();
+            this.product_Name = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Quentity = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.mrp = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Product_Total = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.gb_Add_Customer = new System.Windows.Forms.GroupBox();
+            this.lbl_Product_Name = new System.Windows.Forms.Label();
+            this.tb_Product_Name = new System.Windows.Forms.TextBox();
             this.lbl_resent_Bill = new System.Windows.Forms.Label();
             this.tb_Recent_Bill = new System.Windows.Forms.TextBox();
+            this.tb_Product_Total = new System.Windows.Forms.TextBox();
+            this.lbl_Product_Total = new System.Windows.Forms.Label();
             this.lbl_Tot_Bills_Today = new System.Windows.Forms.Label();
             this.tb_Tot_Bills_Today = new System.Windows.Forms.TextBox();
             this.lbl_MRP = new System.Windows.Forms.Label();
             this.tb_MRP = new System.Windows.Forms.TextBox();
-            this.lbl_Product_Total = new System.Windows.Forms.Label();
-            this.tb_Product_Total = new System.Windows.Forms.TextBox();
             this.lbl_Quantity = new System.Windows.Forms.Label();
             this.tb_Quantity = new System.Windows.Forms.TextBox();
-            this.lbl_Customer_ID = new System.Windows.Forms.Label();
             this.lbl_Barcode = new System.Windows.Forms.Label();
-            this.lbl_Customer_Name = new System.Windows.Forms.Label();
-            this.tb_Coustomer_ID = new System.Windows.Forms.TextBox();
             this.tb_Barcode = new System.Windows.Forms.TextBox();
-            this.tb_Costomer_Name = new System.Windows.Forms.TextBox();
             this.gb_Manu = new System.Windows.Forms.GroupBox();
             this.lbl_Preview = new System.Windows.Forms.Label();
             this.cmb_Preview = new System.Windows.Forms.ComboBox();
@@ -126,11 +123,6 @@ namespace My_Shop_Billing_System.Forms.POS
             this.gb_Total_Bill.Controls.Add(this.lbl_Tot_items);
             this.gb_Total_Bill.Controls.Add(this.tb_Tot_items);
             this.gb_Total_Bill.Controls.Add(this.tb_Final_Bill);
-            this.gb_Total_Bill.Controls.Add(this.tb_Discount);
-            this.gb_Total_Bill.Controls.Add(this.tb_Total_Bill);
-            this.gb_Total_Bill.Controls.Add(this.lbl_Tot_Bill);
-            this.gb_Total_Bill.Controls.Add(this.lbl_Percentage);
-            this.gb_Total_Bill.Controls.Add(this.lbl_Discount);
             this.gb_Total_Bill.Controls.Add(this.lbl_Bill);
             this.gb_Total_Bill.Controls.Add(this.btn_Submit);
             this.gb_Total_Bill.Dock = System.Windows.Forms.DockStyle.Bottom;
@@ -175,62 +167,6 @@ namespace My_Shop_Billing_System.Forms.POS
             this.tb_Final_Bill.Size = new System.Drawing.Size(227, 74);
             this.tb_Final_Bill.TabIndex = 27;
             // 
-            // tb_Discount
-            // 
-            this.tb_Discount.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Discount.Font = new System.Drawing.Font("Microsoft Sans Serif", 19F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Discount.Location = new System.Drawing.Point(983, 58);
-            this.tb_Discount.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Discount.MaxLength = 10;
-            this.tb_Discount.Name = "tb_Discount";
-            this.tb_Discount.Size = new System.Drawing.Size(140, 43);
-            this.tb_Discount.TabIndex = 22;
-            // 
-            // tb_Total_Bill
-            // 
-            this.tb_Total_Bill.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Total_Bill.Enabled = false;
-            this.tb_Total_Bill.Font = new System.Drawing.Font("Microsoft Sans Serif", 19F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Total_Bill.Location = new System.Drawing.Point(671, 59);
-            this.tb_Total_Bill.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Total_Bill.MaxLength = 10;
-            this.tb_Total_Bill.Name = "tb_Total_Bill";
-            this.tb_Total_Bill.Size = new System.Drawing.Size(179, 43);
-            this.tb_Total_Bill.TabIndex = 28;
-            // 
-            // lbl_Tot_Bill
-            // 
-            this.lbl_Tot_Bill.AutoSize = true;
-            this.lbl_Tot_Bill.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Tot_Bill.Location = new System.Drawing.Point(556, 65);
-            this.lbl_Tot_Bill.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Tot_Bill.Name = "lbl_Tot_Bill";
-            this.lbl_Tot_Bill.Size = new System.Drawing.Size(107, 26);
-            this.lbl_Tot_Bill.TabIndex = 26;
-            this.lbl_Tot_Bill.Text = "Total Bill :";
-            // 
-            // lbl_Percentage
-            // 
-            this.lbl_Percentage.AutoSize = true;
-            this.lbl_Percentage.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Percentage.Location = new System.Drawing.Point(1131, 65);
-            this.lbl_Percentage.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Percentage.Name = "lbl_Percentage";
-            this.lbl_Percentage.Size = new System.Drawing.Size(35, 29);
-            this.lbl_Percentage.TabIndex = 24;
-            this.lbl_Percentage.Text = "%";
-            // 
-            // lbl_Discount
-            // 
-            this.lbl_Discount.AutoSize = true;
-            this.lbl_Discount.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Discount.Location = new System.Drawing.Point(875, 67);
-            this.lbl_Discount.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Discount.Name = "lbl_Discount";
-            this.lbl_Discount.Size = new System.Drawing.Size(109, 26);
-            this.lbl_Discount.TabIndex = 25;
-            this.lbl_Discount.Text = "Discount :";
-            // 
             // lbl_Bill
             // 
             this.lbl_Bill.AutoSize = true;
@@ -260,80 +196,160 @@ namespace My_Shop_Billing_System.Forms.POS
             // 
             this.gb_gread.Controls.Add(this.dgv_bill);
             this.gb_gread.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.gb_gread.Location = new System.Drawing.Point(4, 144);
+            this.gb_gread.Location = new System.Drawing.Point(4, 174);
             this.gb_gread.Name = "gb_gread";
-            this.gb_gread.Size = new System.Drawing.Size(1580, 519);
+            this.gb_gread.Size = new System.Drawing.Size(1580, 489);
             this.gb_gread.TabIndex = 28;
             this.gb_gread.TabStop = false;
             // 
             // dgv_bill
             // 
+            this.dgv_bill.AllowUserToAddRows = false;
+            this.dgv_bill.AllowUserToDeleteRows = false;
             this.dgv_bill.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgv_bill.BackgroundColor = System.Drawing.Color.White;
             this.dgv_bill.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgv_bill.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.product_Name,
+            this.Quentity,
+            this.mrp,
+            this.Product_Total});
             this.dgv_bill.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgv_bill.Location = new System.Drawing.Point(3, 20);
             this.dgv_bill.Name = "dgv_bill";
+            this.dgv_bill.ReadOnly = true;
             this.dgv_bill.RowHeadersWidth = 51;
             this.dgv_bill.RowTemplate.Height = 24;
-            this.dgv_bill.Size = new System.Drawing.Size(1574, 496);
+            this.dgv_bill.Size = new System.Drawing.Size(1574, 466);
             this.dgv_bill.TabIndex = 0;
-            this.dgv_bill.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
+            // 
+            // product_Name
+            // 
+            this.product_Name.HeaderText = "Product Name";
+            this.product_Name.MinimumWidth = 6;
+            this.product_Name.Name = "product_Name";
+            this.product_Name.ReadOnly = true;
+            // 
+            // Quentity
+            // 
+            this.Quentity.HeaderText = "Quentity";
+            this.Quentity.MinimumWidth = 6;
+            this.Quentity.Name = "Quentity";
+            this.Quentity.ReadOnly = true;
+            // 
+            // mrp
+            // 
+            this.mrp.HeaderText = "M.R.P.";
+            this.mrp.MinimumWidth = 6;
+            this.mrp.Name = "mrp";
+            this.mrp.ReadOnly = true;
+            // 
+            // Product_Total
+            // 
+            this.Product_Total.HeaderText = "Product Total";
+            this.Product_Total.MinimumWidth = 6;
+            this.Product_Total.Name = "Product_Total";
+            this.Product_Total.ReadOnly = true;
             // 
             // gb_Add_Customer
             // 
+            this.gb_Add_Customer.Controls.Add(this.lbl_Product_Name);
+            this.gb_Add_Customer.Controls.Add(this.tb_Product_Name);
             this.gb_Add_Customer.Controls.Add(this.lbl_resent_Bill);
             this.gb_Add_Customer.Controls.Add(this.tb_Recent_Bill);
+            this.gb_Add_Customer.Controls.Add(this.tb_Product_Total);
+            this.gb_Add_Customer.Controls.Add(this.lbl_Product_Total);
             this.gb_Add_Customer.Controls.Add(this.lbl_Tot_Bills_Today);
             this.gb_Add_Customer.Controls.Add(this.tb_Tot_Bills_Today);
             this.gb_Add_Customer.Controls.Add(this.lbl_MRP);
             this.gb_Add_Customer.Controls.Add(this.tb_MRP);
-            this.gb_Add_Customer.Controls.Add(this.lbl_Product_Total);
-            this.gb_Add_Customer.Controls.Add(this.tb_Product_Total);
             this.gb_Add_Customer.Controls.Add(this.lbl_Quantity);
             this.gb_Add_Customer.Controls.Add(this.tb_Quantity);
-            this.gb_Add_Customer.Controls.Add(this.lbl_Customer_ID);
             this.gb_Add_Customer.Controls.Add(this.lbl_Barcode);
-            this.gb_Add_Customer.Controls.Add(this.lbl_Customer_Name);
-            this.gb_Add_Customer.Controls.Add(this.tb_Coustomer_ID);
             this.gb_Add_Customer.Controls.Add(this.tb_Barcode);
-            this.gb_Add_Customer.Controls.Add(this.tb_Costomer_Name);
             this.gb_Add_Customer.Dock = System.Windows.Forms.DockStyle.Top;
             this.gb_Add_Customer.Location = new System.Drawing.Point(4, 21);
             this.gb_Add_Customer.Name = "gb_Add_Customer";
-            this.gb_Add_Customer.Size = new System.Drawing.Size(1580, 123);
+            this.gb_Add_Customer.Size = new System.Drawing.Size(1580, 153);
             this.gb_Add_Customer.TabIndex = 27;
             this.gb_Add_Customer.TabStop = false;
             this.gb_Add_Customer.Text = "Add Customer";
+            // 
+            // lbl_Product_Name
+            // 
+            this.lbl_Product_Name.AutoSize = true;
+            this.lbl_Product_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Product_Name.Location = new System.Drawing.Point(19, 85);
+            this.lbl_Product_Name.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_Product_Name.Name = "lbl_Product_Name";
+            this.lbl_Product_Name.Size = new System.Drawing.Size(189, 29);
+            this.lbl_Product_Name.TabIndex = 43;
+            this.lbl_Product_Name.Text = "Product Name :";
+            // 
+            // tb_Product_Name
+            // 
+            this.tb_Product_Name.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Product_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Product_Name.Location = new System.Drawing.Point(220, 81);
+            this.tb_Product_Name.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Product_Name.MaxLength = 80;
+            this.tb_Product_Name.Name = "tb_Product_Name";
+            this.tb_Product_Name.Size = new System.Drawing.Size(432, 41);
+            this.tb_Product_Name.TabIndex = 42;
+            this.tb_Product_Name.TextChanged += new System.EventHandler(this.tb_Product_Name_TextChanged);
             // 
             // lbl_resent_Bill
             // 
             this.lbl_resent_Bill.AutoSize = true;
             this.lbl_resent_Bill.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_resent_Bill.Location = new System.Drawing.Point(1220, 71);
+            this.lbl_resent_Bill.Location = new System.Drawing.Point(1005, 26);
             this.lbl_resent_Bill.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbl_resent_Bill.Name = "lbl_resent_Bill";
-            this.lbl_resent_Bill.Size = new System.Drawing.Size(117, 26);
+            this.lbl_resent_Bill.Size = new System.Drawing.Size(129, 26);
             this.lbl_resent_Bill.TabIndex = 41;
-            this.lbl_resent_Bill.Text = "Recent Bill";
+            this.lbl_resent_Bill.Text = "Recent Bill :";
             // 
             // tb_Recent_Bill
             // 
             this.tb_Recent_Bill.BackColor = System.Drawing.SystemColors.Info;
             this.tb_Recent_Bill.Enabled = false;
             this.tb_Recent_Bill.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Recent_Bill.Location = new System.Drawing.Point(1376, 70);
+            this.tb_Recent_Bill.Location = new System.Drawing.Point(1146, 23);
             this.tb_Recent_Bill.Margin = new System.Windows.Forms.Padding(4);
             this.tb_Recent_Bill.MaxLength = 100;
             this.tb_Recent_Bill.Name = "tb_Recent_Bill";
-            this.tb_Recent_Bill.Size = new System.Drawing.Size(140, 32);
+            this.tb_Recent_Bill.Size = new System.Drawing.Size(119, 32);
             this.tb_Recent_Bill.TabIndex = 40;
+            // 
+            // tb_Product_Total
+            // 
+            this.tb_Product_Total.BackColor = System.Drawing.SystemColors.Info;
+            this.tb_Product_Total.Enabled = false;
+            this.tb_Product_Total.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Product_Total.Location = new System.Drawing.Point(1478, 83);
+            this.tb_Product_Total.Margin = new System.Windows.Forms.Padding(4);
+            this.tb_Product_Total.MaxLength = 100;
+            this.tb_Product_Total.Name = "tb_Product_Total";
+            this.tb_Product_Total.Size = new System.Drawing.Size(148, 41);
+            this.tb_Product_Total.TabIndex = 34;
+            this.tb_Product_Total.TextChanged += new System.EventHandler(this.tb_Product_Total_TextChanged);
+            // 
+            // lbl_Product_Total
+            // 
+            this.lbl_Product_Total.AutoSize = true;
+            this.lbl_Product_Total.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Product_Total.Location = new System.Drawing.Point(1323, 90);
+            this.lbl_Product_Total.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_Product_Total.Name = "lbl_Product_Total";
+            this.lbl_Product_Total.Size = new System.Drawing.Size(152, 26);
+            this.lbl_Product_Total.TabIndex = 35;
+            this.lbl_Product_Total.Text = "Product Total :";
             // 
             // lbl_Tot_Bills_Today
             // 
             this.lbl_Tot_Bills_Today.AutoSize = true;
             this.lbl_Tot_Bills_Today.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Tot_Bills_Today.Location = new System.Drawing.Point(1275, 23);
+            this.lbl_Tot_Bills_Today.Location = new System.Drawing.Point(1301, 23);
             this.lbl_Tot_Bills_Today.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbl_Tot_Bills_Today.Name = "lbl_Tot_Bills_Today";
             this.lbl_Tot_Bills_Today.Size = new System.Drawing.Size(129, 26);
@@ -345,18 +361,19 @@ namespace My_Shop_Billing_System.Forms.POS
             this.tb_Tot_Bills_Today.BackColor = System.Drawing.SystemColors.Info;
             this.tb_Tot_Bills_Today.Enabled = false;
             this.tb_Tot_Bills_Today.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Tot_Bills_Today.Location = new System.Drawing.Point(1422, 22);
+            this.tb_Tot_Bills_Today.Location = new System.Drawing.Point(1445, 19);
             this.tb_Tot_Bills_Today.Margin = new System.Windows.Forms.Padding(4);
             this.tb_Tot_Bills_Today.MaxLength = 100;
             this.tb_Tot_Bills_Today.Name = "tb_Tot_Bills_Today";
-            this.tb_Tot_Bills_Today.Size = new System.Drawing.Size(140, 32);
+            this.tb_Tot_Bills_Today.Size = new System.Drawing.Size(119, 32);
             this.tb_Tot_Bills_Today.TabIndex = 38;
+            this.tb_Tot_Bills_Today.Text = "0";
             // 
             // lbl_MRP
             // 
             this.lbl_MRP.AutoSize = true;
             this.lbl_MRP.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_MRP.Location = new System.Drawing.Point(987, 26);
+            this.lbl_MRP.Location = new System.Drawing.Point(1027, 89);
             this.lbl_MRP.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbl_MRP.Name = "lbl_MRP";
             this.lbl_MRP.Size = new System.Drawing.Size(97, 26);
@@ -367,126 +384,63 @@ namespace My_Shop_Billing_System.Forms.POS
             // 
             this.tb_MRP.BackColor = System.Drawing.SystemColors.Info;
             this.tb_MRP.Enabled = false;
-            this.tb_MRP.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_MRP.Location = new System.Drawing.Point(1093, 23);
+            this.tb_MRP.Font = new System.Drawing.Font("Microsoft Sans Serif", 25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_MRP.Location = new System.Drawing.Point(1132, 76);
             this.tb_MRP.Margin = new System.Windows.Forms.Padding(4);
             this.tb_MRP.MaxLength = 100;
             this.tb_MRP.Name = "tb_MRP";
-            this.tb_MRP.Size = new System.Drawing.Size(140, 32);
+            this.tb_MRP.Size = new System.Drawing.Size(173, 55);
             this.tb_MRP.TabIndex = 36;
-            // 
-            // lbl_Product_Total
-            // 
-            this.lbl_Product_Total.AutoSize = true;
-            this.lbl_Product_Total.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Product_Total.Location = new System.Drawing.Point(740, 69);
-            this.lbl_Product_Total.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Product_Total.Name = "lbl_Product_Total";
-            this.lbl_Product_Total.Size = new System.Drawing.Size(152, 26);
-            this.lbl_Product_Total.TabIndex = 35;
-            this.lbl_Product_Total.Text = "Product Total :";
-            // 
-            // tb_Product_Total
-            // 
-            this.tb_Product_Total.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Product_Total.Enabled = false;
-            this.tb_Product_Total.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Product_Total.Location = new System.Drawing.Point(912, 65);
-            this.tb_Product_Total.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Product_Total.MaxLength = 100;
-            this.tb_Product_Total.Name = "tb_Product_Total";
-            this.tb_Product_Total.Size = new System.Drawing.Size(255, 32);
-            this.tb_Product_Total.TabIndex = 34;
+            this.tb_MRP.TextChanged += new System.EventHandler(this.tb_MRP_TextChanged);
             // 
             // lbl_Quantity
             // 
             this.lbl_Quantity.AutoSize = true;
-            this.lbl_Quantity.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Quantity.Location = new System.Drawing.Point(442, 66);
+            this.lbl_Quantity.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Quantity.Location = new System.Drawing.Point(672, 89);
             this.lbl_Quantity.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbl_Quantity.Name = "lbl_Quantity";
-            this.lbl_Quantity.Size = new System.Drawing.Size(105, 26);
+            this.lbl_Quantity.Size = new System.Drawing.Size(121, 29);
             this.lbl_Quantity.TabIndex = 33;
             this.lbl_Quantity.Text = "Quantity :";
             // 
             // tb_Quantity
             // 
             this.tb_Quantity.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Quantity.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Quantity.Location = new System.Drawing.Point(559, 66);
+            this.tb_Quantity.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Quantity.Location = new System.Drawing.Point(806, 79);
             this.tb_Quantity.Margin = new System.Windows.Forms.Padding(4);
             this.tb_Quantity.MaxLength = 100;
             this.tb_Quantity.Name = "tb_Quantity";
-            this.tb_Quantity.Size = new System.Drawing.Size(134, 32);
+            this.tb_Quantity.Size = new System.Drawing.Size(203, 45);
             this.tb_Quantity.TabIndex = 32;
-            // 
-            // lbl_Customer_ID
-            // 
-            this.lbl_Customer_ID.AutoSize = true;
-            this.lbl_Customer_ID.BackColor = System.Drawing.Color.White;
-            this.lbl_Customer_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Customer_ID.Location = new System.Drawing.Point(20, 27);
-            this.lbl_Customer_ID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Customer_ID.Name = "lbl_Customer_ID";
-            this.lbl_Customer_ID.Size = new System.Drawing.Size(147, 26);
-            this.lbl_Customer_ID.TabIndex = 8;
-            this.lbl_Customer_ID.Text = "Customer ID :";
+            this.tb_Quantity.Text = "0";
+            this.tb_Quantity.TextChanged += new System.EventHandler(this.tb_Quantity_TextChanged);
             // 
             // lbl_Barcode
             // 
             this.lbl_Barcode.AutoSize = true;
-            this.lbl_Barcode.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Barcode.Location = new System.Drawing.Point(20, 66);
+            this.lbl_Barcode.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Barcode.Location = new System.Drawing.Point(16, 32);
             this.lbl_Barcode.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbl_Barcode.Name = "lbl_Barcode";
-            this.lbl_Barcode.Size = new System.Drawing.Size(105, 26);
+            this.lbl_Barcode.Size = new System.Drawing.Size(121, 29);
             this.lbl_Barcode.TabIndex = 9;
             this.lbl_Barcode.Text = "Barcode :";
-            // 
-            // lbl_Customer_Name
-            // 
-            this.lbl_Customer_Name.AutoSize = true;
-            this.lbl_Customer_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Customer_Name.Location = new System.Drawing.Point(306, 26);
-            this.lbl_Customer_Name.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lbl_Customer_Name.Name = "lbl_Customer_Name";
-            this.lbl_Customer_Name.Size = new System.Drawing.Size(190, 26);
-            this.lbl_Customer_Name.TabIndex = 9;
-            this.lbl_Customer_Name.Text = "Customer Name : ";
-            // 
-            // tb_Coustomer_ID
-            // 
-            this.tb_Coustomer_ID.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Coustomer_ID.Enabled = false;
-            this.tb_Coustomer_ID.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Coustomer_ID.Location = new System.Drawing.Point(186, 24);
-            this.tb_Coustomer_ID.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Coustomer_ID.MaxLength = 5;
-            this.tb_Coustomer_ID.Name = "tb_Coustomer_ID";
-            this.tb_Coustomer_ID.Size = new System.Drawing.Size(102, 32);
-            this.tb_Coustomer_ID.TabIndex = 6;
             // 
             // tb_Barcode
             // 
             this.tb_Barcode.BackColor = System.Drawing.Color.Yellow;
-            this.tb_Barcode.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Barcode.Location = new System.Drawing.Point(163, 66);
+            this.tb_Barcode.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Barcode.Location = new System.Drawing.Point(148, 22);
             this.tb_Barcode.Margin = new System.Windows.Forms.Padding(4);
             this.tb_Barcode.MaxLength = 80;
             this.tb_Barcode.Name = "tb_Barcode";
-            this.tb_Barcode.Size = new System.Drawing.Size(243, 32);
+            this.tb_Barcode.Size = new System.Drawing.Size(812, 45);
             this.tb_Barcode.TabIndex = 7;
-            // 
-            // tb_Costomer_Name
-            // 
-            this.tb_Costomer_Name.BackColor = System.Drawing.SystemColors.Info;
-            this.tb_Costomer_Name.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tb_Costomer_Name.Location = new System.Drawing.Point(518, 21);
-            this.tb_Costomer_Name.Margin = new System.Windows.Forms.Padding(4);
-            this.tb_Costomer_Name.MaxLength = 80;
-            this.tb_Costomer_Name.Name = "tb_Costomer_Name";
-            this.tb_Costomer_Name.Size = new System.Drawing.Size(465, 32);
-            this.tb_Costomer_Name.TabIndex = 7;
+            this.tb_Barcode.Click += new System.EventHandler(this.tb_Barcode_Click);
+            this.tb_Barcode.TextChanged += new System.EventHandler(this.tb_Barcode_TextChanged);
+            this.tb_Barcode.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.tb_Barcode_KeyPress);
             // 
             // gb_Manu
             // 
@@ -609,6 +563,7 @@ namespace My_Shop_Billing_System.Forms.POS
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = " ";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.Load += new System.EventHandler(this.frm_Add_Sales_Load);
             this.tabControl1.ResumeLayout(false);
             this.tab_Pag.ResumeLayout(false);
             this.gb_Add_Add_Marchant_Details.ResumeLayout(false);
@@ -646,12 +601,8 @@ namespace My_Shop_Billing_System.Forms.POS
         private System.Windows.Forms.TextBox tb_Product_Total;
         private System.Windows.Forms.Label lbl_Quantity;
         private System.Windows.Forms.TextBox tb_Quantity;
-        private System.Windows.Forms.Label lbl_Customer_ID;
         private System.Windows.Forms.Label lbl_Barcode;
-        private System.Windows.Forms.Label lbl_Customer_Name;
-        private System.Windows.Forms.TextBox tb_Coustomer_ID;
         private System.Windows.Forms.TextBox tb_Barcode;
-        private System.Windows.Forms.TextBox tb_Costomer_Name;
         private System.Windows.Forms.GroupBox gb_Manu;
         private System.Windows.Forms.ComboBox cmb_Print;
         private System.Windows.Forms.Label label2;
@@ -663,12 +614,13 @@ namespace My_Shop_Billing_System.Forms.POS
         private System.Windows.Forms.Label lbl_Tot_items;
         private System.Windows.Forms.TextBox tb_Tot_items;
         private System.Windows.Forms.TextBox tb_Final_Bill;
-        private System.Windows.Forms.TextBox tb_Discount;
-        private System.Windows.Forms.TextBox tb_Total_Bill;
-        private System.Windows.Forms.Label lbl_Tot_Bill;
-        private System.Windows.Forms.Label lbl_Percentage;
-        private System.Windows.Forms.Label lbl_Discount;
         private System.Windows.Forms.Label lbl_Bill;
         private System.Windows.Forms.Button btn_Submit;
+        private System.Windows.Forms.Label lbl_Product_Name;
+        private System.Windows.Forms.TextBox tb_Product_Name;
+        private System.Windows.Forms.DataGridViewTextBoxColumn product_Name;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Quentity;
+        private System.Windows.Forms.DataGridViewTextBoxColumn mrp;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Product_Total;
     }
 }

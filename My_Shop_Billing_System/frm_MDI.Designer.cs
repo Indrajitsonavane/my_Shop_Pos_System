@@ -42,7 +42,7 @@ namespace My_Shop_Billing_System
             this.viewSupplierToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.MDI_Manu_Strip = new System.Windows.Forms.MenuStrip();
             this.homeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnu_Sals = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnu_Sale = new System.Windows.Forms.ToolStripMenuItem();
             this.addCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.viewCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_Product = new System.Windows.Forms.ToolStripMenuItem();
@@ -59,7 +59,8 @@ namespace My_Shop_Billing_System
             this.mnu_Supplier = new System.Windows.Forms.ToolStripMenuItem();
             this.addSuppliertoolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.updateSupplierToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.settingToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnu_setting = new System.Windows.Forms.ToolStripMenuItem();
+            this.lOGINToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ts_Bottom_Manu.SuspendLayout();
             this.MDI_Manu_Strip.SuspendLayout();
             this.SuspendLayout();
@@ -118,6 +119,7 @@ namespace My_Shop_Billing_System
             this.lOGOUTToolStripMenuItem.Name = "lOGOUTToolStripMenuItem";
             this.lOGOUTToolStripMenuItem.Size = new System.Drawing.Size(107, 32);
             this.lOGOUTToolStripMenuItem.Text = "LOG OUT";
+            this.lOGOUTToolStripMenuItem.Click += new System.EventHandler(this.lOGOUTToolStripMenuItem_Click);
             // 
             // ts_Bottom_Manu
             // 
@@ -131,7 +133,6 @@ namespace My_Shop_Billing_System
             this.ts_Bottom_Manu.Name = "ts_Bottom_Manu";
             this.ts_Bottom_Manu.Size = new System.Drawing.Size(1924, 31);
             this.ts_Bottom_Manu.TabIndex = 9;
-            this.ts_Bottom_Manu.Text = "toolStrip1";
             // 
             // ts_User
             // 
@@ -165,7 +166,7 @@ namespace My_Shop_Billing_System
             this.MDI_Manu_Strip.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.MDI_Manu_Strip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.homeToolStripMenuItem,
-            this.mnu_Sals,
+            this.mnu_Sale,
             this.mnu_Product,
             this.mnu_Category,
             this.mnu_Stock,
@@ -173,7 +174,8 @@ namespace My_Shop_Billing_System
             this.mnu_User,
             this.mnu_Shop,
             this.lOGOUTToolStripMenuItem,
-            this.settingToolStripMenuItem});
+            this.mnu_setting,
+            this.lOGINToolStripMenuItem});
             this.MDI_Manu_Strip.Location = new System.Drawing.Point(0, 0);
             this.MDI_Manu_Strip.Name = "MDI_Manu_Strip";
             this.MDI_Manu_Strip.Size = new System.Drawing.Size(1924, 36);
@@ -186,16 +188,17 @@ namespace My_Shop_Billing_System
             this.homeToolStripMenuItem.Name = "homeToolStripMenuItem";
             this.homeToolStripMenuItem.Size = new System.Drawing.Size(79, 32);
             this.homeToolStripMenuItem.Text = "Home";
+            this.homeToolStripMenuItem.Click += new System.EventHandler(this.homeToolStripMenuItem_Click);
             // 
-            // mnu_Sals
+            // mnu_Sale
             // 
-            this.mnu_Sals.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnu_Sale.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addCustomerToolStripMenuItem,
             this.viewCustomerToolStripMenuItem});
-            this.mnu_Sals.ForeColor = System.Drawing.Color.Black;
-            this.mnu_Sals.Name = "mnu_Sals";
-            this.mnu_Sals.Size = new System.Drawing.Size(70, 32);
-            this.mnu_Sals.Text = "Sales";
+            this.mnu_Sale.ForeColor = System.Drawing.Color.Black;
+            this.mnu_Sale.Name = "mnu_Sale";
+            this.mnu_Sale.Size = new System.Drawing.Size(70, 32);
+            this.mnu_Sale.Text = "Sales";
             // 
             // addCustomerToolStripMenuItem
             // 
@@ -329,11 +332,19 @@ namespace My_Shop_Billing_System
             this.updateSupplierToolStripMenuItem.Text = "Update Supplier";
             this.updateSupplierToolStripMenuItem.Click += new System.EventHandler(this.updateSupplierToolStripMenuItem_Click);
             // 
-            // settingToolStripMenuItem
+            // mnu_setting
             // 
-            this.settingToolStripMenuItem.Name = "settingToolStripMenuItem";
-            this.settingToolStripMenuItem.Size = new System.Drawing.Size(89, 32);
-            this.settingToolStripMenuItem.Text = "Setting";
+            this.mnu_setting.Name = "mnu_setting";
+            this.mnu_setting.Size = new System.Drawing.Size(89, 32);
+            this.mnu_setting.Text = "Setting";
+            // 
+            // lOGINToolStripMenuItem
+            // 
+            this.lOGINToolStripMenuItem.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
+            this.lOGINToolStripMenuItem.Name = "lOGINToolStripMenuItem";
+            this.lOGINToolStripMenuItem.Size = new System.Drawing.Size(83, 32);
+            this.lOGINToolStripMenuItem.Text = "LOGIN";
+            this.lOGINToolStripMenuItem.Click += new System.EventHandler(this.lOGINToolStripMenuItem_Click);
             // 
             // frm_MDI
             // 
@@ -372,7 +383,7 @@ namespace My_Shop_Billing_System
         private System.Windows.Forms.ToolStripMenuItem viewSupplierToolStripMenuItem;
         private System.Windows.Forms.MenuStrip MDI_Manu_Strip;
         private System.Windows.Forms.ToolStripMenuItem homeToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem mnu_Sals;
+        private System.Windows.Forms.ToolStripMenuItem mnu_Sale;
         private System.Windows.Forms.ToolStripMenuItem addCustomerToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem viewCustomerToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem mnu_Product;
@@ -389,6 +400,7 @@ namespace My_Shop_Billing_System
         private System.Windows.Forms.ToolStripMenuItem mnu_Supplier;
         private System.Windows.Forms.ToolStripMenuItem addSuppliertoolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem updateSupplierToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem settingToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem mnu_setting;
+        private System.Windows.Forms.ToolStripMenuItem lOGINToolStripMenuItem;
     }
 }

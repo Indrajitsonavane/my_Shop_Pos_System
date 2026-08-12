@@ -1,4 +1,5 @@
-﻿using System;
+﻿using My_Shop_Billing_System.Forms.Shop;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -60,7 +61,7 @@ namespace My_Shop_Billing_System
         private void viewProductToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Mdi_Clear();
-            Forms.Product.frm_View_Product  obj = new Forms.Product.frm_View_Product();
+            Forms.Product.frm_View_Product obj = new Forms.Product.frm_View_Product();
             obj.MdiParent = this;
             obj.Show();
         }
@@ -150,19 +151,97 @@ namespace My_Shop_Billing_System
         // for clear MDI Container
         public void Mdi_Clear()
         {
-            foreach (Form childForm in this.MdiChildren)
+            foreach (Form frm in this.MdiChildren)
             {
-                // Keep the active form open, close the rest
-                if (childForm != this.ActiveMdiChild)
-                {
-                    childForm.Close();
-                }
+                frm.Close();   // or frm.Dispose();
             }
         }
 
         private void frm_MDI_Load(object sender, EventArgs e)
         {
 
+            mnu_Sale.Visible = false;
+            mnu_Product.Visible = false;
+            mnu_Category.Visible = false;
+            mnu_Stock.Visible = false;
+            mnu_Supplier.Visible = false;
+            mnu_User.Visible = false;
+            mnu_Shop.Visible= false;
+            mnu_setting.Visible = false;
+
+            Mdi_Clear();
+            frm_Login obj = new frm_Login();
+            obj.ShowDialog();
+
+            ts_User.Text = "User Name : "+ My_Shop_Billing_System.Helper.cls_helper.Username;
+            
+            if (My_Shop_Billing_System.Helper.cls_helper.flag_L == true)
+            {
+                mnu_Sale.Visible = false;
+                mnu_Product.Visible = false;
+                mnu_Category.Visible = false;
+                mnu_Stock.Visible = false;
+                mnu_Supplier.Visible = false;
+                mnu_User.Visible = false;
+                mnu_Shop.Visible = false;
+                mnu_setting.Visible = false;
+            }
+
+         
+            if (My_Shop_Billing_System.Helper.cls_helper.User_Role == 2) //casher
+            {
+                mnu_Sale.Visible = true;
+                mnu_Product.Visible = false;
+                mnu_Category.Visible = false;
+                mnu_Stock.Visible = true;
+                mnu_Supplier.Visible = false;
+                mnu_User.Visible = false;
+                mnu_Shop.Visible = false;
+                mnu_setting.Visible = true;
+
+            }
+            else if(My_Shop_Billing_System.Helper.cls_helper.User_Role == 3)  // manager
+            {
+                mnu_Sale.Visible = true;
+                mnu_Product.Visible = true;
+                mnu_Category.Visible = true;
+                mnu_Stock.Visible = true;
+                mnu_Supplier.Visible = true;
+                mnu_User.Visible = true;
+                mnu_Shop.Visible = false;
+                mnu_setting.Visible = true;
+
+            }
+            else if (My_Shop_Billing_System.Helper.cls_helper.User_Role == 1) // admin
+            {
+                mnu_Sale.Visible = true;
+                mnu_Product.Visible = true;
+                mnu_Category.Visible = true;
+                mnu_Stock.Visible = true;
+                mnu_Supplier.Visible = true;
+                mnu_User.Visible = true;
+                mnu_Shop.Visible = true;
+                mnu_setting.Visible = true;
+
+            }
+
+        }
+
+        private void lOGOUTToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+        }
+
+        private void homeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+        }
+
+        private void lOGINToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Mdi_Clear();
+            frm_Login obj = new frm_Login();
+            obj.ShowDialog();
         }
     }
 }
